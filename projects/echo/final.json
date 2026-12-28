@@ -1,0 +1,9920 @@
+{
+ "shots": {
+  "fps": 30,
+  "width": 540,
+  "height": 960,
+  "shots": [
+   {
+    "id": "000_stop",
+    "frames": 34,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": false
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ],
+      "talk": [
+       [
+        3,
+        7
+       ],
+       [
+        8,
+        13
+       ],
+       [
+        13,
+        23
+       ],
+       [
+        30,
+        34
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        3.3600000000000003,
+        5.77,
+        12
+       ],
+       "target": [
+        0,
+        3.57,
+        0
+       ]
+      },
+      {
+       "f": 33,
+       "pos": [
+        2.9457600000000004,
+        4.824,
+        8.16
+       ],
+       "target": [
+        0,
+        3.57,
+        0
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "001_sign",
+    "frames": 32,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": false,
+     "night": true,
+     "noCoat": false,
+     "rule": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.46,
+        5.26,
+        10.5
+       ],
+       "target": [
+        1.5525000000000002,
+        4.56,
+        -1
+       ]
+      },
+      {
+       "f": 7,
+       "pos": [
+        0.4485,
+        5.26,
+        10.2125
+       ],
+       "target": [
+        0,
+        4.56,
+        -1
+       ],
+       "ease": "easeOutSine"
+      },
+      {
+       "f": 31,
+       "pos": [
+        -0.38663000000000003,
+        4.959,
+        8.43
+       ],
+       "target": [
+        0,
+        4.56,
+        -1
+       ]
+      }
+     ],
+     "roll": 1.8
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": [
+     [
+      0,
+      7
+     ]
+    ]
+   },
+   {
+    "id": "002_bus",
+    "frames": 50,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": false
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "driver",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "blank"
+       },
+       {
+        "f": 27,
+        "v": "stunned"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -2.3800000000000003,
+        4.27,
+        17
+       ],
+       "target": [
+        0,
+        3.57,
+        0
+       ]
+      },
+      {
+       "f": 49,
+       "pos": [
+        -0.8224600000000001,
+        3.969,
+        13.94
+       ],
+       "target": [
+        0,
+        3.57,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "003_bus",
+    "frames": 44,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": false
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "wave",
+        "at": 7
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       },
+       {
+        "f": 23,
+        "v": "bigHappy"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        10
+       ],
+       [
+        10,
+        18
+       ],
+       [
+        24,
+        27
+       ],
+       [
+        26,
+        36
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.4000000000000001,
+        4.68,
+        10
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 43,
+       "pos": [
+        0.48380000000000006,
+        4.379,
+        8.2
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "004_home",
+    "frames": 32,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       2.66,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "recoil",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "stunned"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        6
+       ],
+       [
+        6,
+        17
+       ],
+       [
+        24,
+        27
+       ],
+       [
+        26,
+        32
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.54,
+        4.68,
+        8
+       ],
+       "target": [
+        1.58,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        1.568,
+        4.68,
+        7.8
+       ],
+       "target": [
+        2.66,
+        3.98,
+        0
+       ],
+       "ease": "easeOutSine"
+      },
+      {
+       "f": 31,
+       "pos": [
+        2.2729600000000003,
+        4.379,
+        6.56
+       ],
+       "target": [
+        2.66,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": -1.8
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": [
+     [
+      0,
+      7
+     ]
+    ]
+   },
+   {
+    "id": "005_twins",
+    "frames": 33,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "granny",
+      "size": 1,
+      "pos": [
+       -2.26,
+       0
+      ],
+      "yaw": 23,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     },
+     {
+      "character": "gran",
+      "size": 1,
+      "pos": [
+       2.26,
+       0
+      ],
+      "yaw": -23,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.0285,
+        4.84,
+        18.7
+       ],
+       "target": [
+        0,
+        3.14,
+        0
+       ]
+      },
+      {
+       "f": 32,
+       "pos": [
+        -0.43757999999999997,
+        4.109,
+        16.83
+       ],
+       "target": [
+        0,
+        3.14,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "006_home",
+    "frames": 35,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "granny",
+      "size": 1,
+      "pos": [
+       -2.55,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "nod",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -3.81,
+        4.68,
+        9
+       ],
+       "target": [
+        -2.55,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 34,
+       "pos": [
+        -2.98542,
+        4.379,
+        7.38
+       ],
+       "target": [
+        -2.55,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "007_home",
+    "frames": 38,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "gran",
+      "size": 1,
+      "pos": [
+       2.66,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "wave",
+        "at": 6
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "happyArcs"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        4.0600000000000005,
+        4.68,
+        10
+       ],
+       "target": [
+        2.66,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 37,
+       "pos": [
+        3.1438,
+        4.379,
+        8.2
+       ],
+       "target": [
+        2.66,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "008_twins",
+    "frames": 29,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "granny",
+      "size": 1,
+      "pos": [
+       -2.26,
+       0
+      ],
+      "yaw": 23,
+      "clips": [
+       {
+        "clip": "armsUp",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "scream"
+       }
+      ]
+     },
+     {
+      "character": "gran",
+      "size": 1,
+      "pos": [
+       2.26,
+       0
+      ],
+      "yaw": -23,
+      "clips": [
+       {
+        "clip": "armsUp",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "scream"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.0285,
+        4.84,
+        18.7
+       ],
+       "target": [
+        0,
+        3.14,
+        0
+       ]
+      },
+      {
+       "f": 28,
+       "pos": [
+        0.43757999999999997,
+        4.109,
+        16.83
+       ],
+       "target": [
+        0,
+        3.14,
+        0
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "009_home",
+    "frames": 32,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       -2.55,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "recoil",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        3,
+        10
+       ],
+       [
+        10,
+        15
+       ],
+       [
+        16,
+        25
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.5699999999999998,
+        5.12,
+        7
+       ],
+       "target": [
+        -2.55,
+        4.42,
+        0
+       ]
+      },
+      {
+       "f": 31,
+       "pos": [
+        -2.21134,
+        4.819,
+        5.739999999999999
+       ],
+       "target": [
+        -2.55,
+        4.42,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "010_home",
+    "frames": 32,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       2.66,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        5
+       ],
+       [
+        5,
+        14
+       ],
+       [
+        15,
+        19
+       ],
+       [
+        19,
+        28
+       ],
+       [
+        28,
+        31
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.26,
+        4.68,
+        10
+       ],
+       "target": [
+        1.31,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 7,
+       "pos": [
+        1.295,
+        4.68,
+        9.75
+       ],
+       "target": [
+        2.66,
+        3.98,
+        0
+       ],
+       "ease": "easeOutSine"
+      },
+      {
+       "f": 31,
+       "pos": [
+        2.1762,
+        4.379,
+        8.2
+       ],
+       "target": [
+        2.66,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": -1.8
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": [
+     [
+      0,
+      7
+     ]
+    ]
+   },
+   {
+    "id": "011_run",
+    "frames": 40,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": false,
+     "night": true,
+     "noCoat": false
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       -1,
+       -2.2
+      ],
+      "yaw": 14,
+      "clips": [
+       {
+        "clip": "runLeaning",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         -1,
+         -2.2
+        ]
+       },
+       {
+        "f": 39,
+        "pos": [
+         1,
+         4.3
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.8200000000000003,
+        5.45,
+        10.8
+       ],
+       "target": [
+        -1,
+        3.45,
+        -2.2
+       ]
+      },
+      {
+       "f": 39,
+       "pos": [
+        1.7516600000000002,
+        4.59,
+        17.04
+       ],
+       "target": [
+        1,
+        3.45,
+        4.3
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "012_bus",
+    "frames": 46,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": false
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "driver",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 25,
+        "v": "dotSmile"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.4000000000000001,
+        4.68,
+        10
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 45,
+       "pos": [
+        -0.48380000000000006,
+        4.379,
+        8.2
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "013_bus",
+    "frames": 28,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": false
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "driver",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": 9,
+      "clips": [
+       {
+        "clip": "offer",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ],
+      "prop": "ticket"
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.14,
+        4.27,
+        13
+       ],
+       "target": [
+        -0.4,
+        3.57,
+        0
+       ]
+      },
+      {
+       "f": 27,
+       "pos": [
+        -1.05026,
+        3.969,
+        10.66
+       ],
+       "target": [
+        -0.4,
+        3.57,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "014_ticket",
+    "frames": 48,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": true,
+     "noCoat": false,
+     "insert": "ticket"
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.22899999999999998,
+        5.2,
+        12.45
+       ],
+       "target": [
+        0,
+        4.5,
+        1
+       ]
+      },
+      {
+       "f": 47,
+       "pos": [
+        1.0292405,
+        4.899,
+        11.1905
+       ],
+       "target": [
+        0,
+        4.5,
+        1
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "015_bus",
+    "frames": 29,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": false
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "driver",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "pointUp",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "angryTalk"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        5
+       ],
+       [
+        6,
+        9
+       ],
+       [
+        8,
+        12
+       ],
+       [
+        13,
+        18
+       ],
+       [
+        19,
+        22
+       ],
+       [
+        22,
+        29
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.12,
+        4.68,
+        8
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 28,
+       "pos": [
+        0.38704000000000005,
+        4.379,
+        6.56
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "016_clock",
+    "frames": 30,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.62,
+        6.06,
+        3.5999999999999996
+       ],
+       "target": [
+        1,
+        6,
+        -4
+       ]
+      },
+      {
+       "f": 29,
+       "pos": [
+        1.193192,
+        6.0342,
+        2.2319999999999993
+       ],
+       "target": [
+        1,
+        6,
+        -4
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "017_bus",
+    "frames": 49,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": false
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "plead",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 26,
+        "v": "nervous"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        7
+       ],
+       [
+        7,
+        10
+       ],
+       [
+        9,
+        15
+       ],
+       [
+        16,
+        21
+       ],
+       [
+        21,
+        28
+       ],
+       [
+        28,
+        38
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.2600000000000002,
+        4.68,
+        9
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 48,
+       "pos": [
+        0.4354200000000001,
+        4.379,
+        7.38
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "018_bus",
+    "frames": 36,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": false
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "driver",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "shrugOut",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "laugh"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.9800000000000001,
+        5.12,
+        7
+       ],
+       "target": [
+        0,
+        4.42,
+        0
+       ]
+      },
+      {
+       "f": 35,
+       "pos": [
+        -0.33866,
+        4.819,
+        5.739999999999999
+       ],
+       "target": [
+        0,
+        4.42,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "019_home",
+    "frames": 42,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       2.66,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "pointUp",
+        "at": 7
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 22,
+        "v": "dotSmile"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        7
+       ],
+       [
+        7,
+        10
+       ],
+       [
+        10,
+        15
+       ],
+       [
+        16,
+        19
+       ],
+       [
+        17,
+        31
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        3.9200000000000004,
+        4.68,
+        9
+       ],
+       "target": [
+        3.875,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        3.8885000000000005,
+        4.68,
+        8.775
+       ],
+       "target": [
+        2.66,
+        3.98,
+        0
+       ],
+       "ease": "easeOutSine"
+      },
+      {
+       "f": 41,
+       "pos": [
+        3.0954200000000003,
+        4.379,
+        7.38
+       ],
+       "target": [
+        2.66,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": 1.8
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": [
+     [
+      0,
+      7
+     ]
+    ]
+   },
+   {
+    "id": "020_home",
+    "frames": 42,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "nod",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       },
+       {
+        "f": 23,
+        "v": "bigHappy"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        7
+       ],
+       [
+        8,
+        12
+       ],
+       [
+        13,
+        20
+       ],
+       [
+        20,
+        29
+       ],
+       [
+        30,
+        36
+       ],
+       [
+        36,
+        42
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.54,
+        4.27,
+        11
+       ],
+       "target": [
+        0,
+        3.57,
+        0
+       ]
+      },
+      {
+       "f": 41,
+       "pos": [
+        -0.5321800000000001,
+        3.969,
+        9.02
+       ],
+       "target": [
+        0,
+        3.57,
+        0
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "021_home",
+    "frames": 43,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       -2.55,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       },
+       {
+        "f": 23,
+        "v": "bigHappy"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        11
+       ],
+       [
+        11,
+        14
+       ],
+       [
+        15,
+        22
+       ],
+       [
+        22,
+        33
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.7099999999999997,
+        5.12,
+        6
+       ],
+       "target": [
+        -2.55,
+        4.42,
+        0
+       ]
+      },
+      {
+       "f": 42,
+       "pos": [
+        -2.2597199999999997,
+        4.819,
+        4.92
+       ],
+       "target": [
+        -2.55,
+        4.42,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "022_twins",
+    "frames": 26,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "granny",
+      "size": 1,
+      "pos": [
+       -2.26,
+       0
+      ],
+      "yaw": 23,
+      "clips": [
+       {
+        "clip": "nod",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "happyArcs"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        8
+       ],
+       [
+        8,
+        19
+       ]
+      ]
+     },
+     {
+      "character": "gran",
+      "size": 1,
+      "pos": [
+       2.26,
+       0
+      ],
+      "yaw": -23,
+      "clips": [
+       {
+        "clip": "nod",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "happyArcs"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        8
+       ],
+       [
+        8,
+        19
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.0285,
+        4.84,
+        18.7
+       ],
+       "target": [
+        0,
+        3.14,
+        0
+       ]
+      },
+      {
+       "f": 25,
+       "pos": [
+        0.43757999999999997,
+        4.109,
+        16.83
+       ],
+       "target": [
+        0,
+        3.14,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "023_home",
+    "frames": 33,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "recoil",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "stunned"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        3,
+        9
+       ],
+       [
+        9,
+        23
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.12,
+        4.68,
+        8
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 32,
+       "pos": [
+        0.38704000000000005,
+        4.379,
+        6.56
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "024_home",
+    "frames": 48,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       -2.55,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "shrugOut",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 26,
+        "v": "dotSmile"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        5
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        8,
+        11
+       ],
+       [
+        10,
+        17
+       ],
+       [
+        18,
+        21
+       ],
+       [
+        21,
+        38
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -3.81,
+        4.68,
+        9
+       ],
+       "target": [
+        -2.55,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 47,
+       "pos": [
+        -2.98542,
+        4.379,
+        7.38
+       ],
+       "target": [
+        -2.55,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "025_clock",
+    "frames": 48,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.62,
+        6.06,
+        3.5999999999999996
+       ],
+       "target": [
+        1,
+        6,
+        -4
+       ]
+      },
+      {
+       "f": 47,
+       "pos": [
+        0.1836080000000001,
+        6.0342,
+        2.2319999999999993
+       ],
+       "target": [
+        1,
+        6,
+        -4
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "026_home",
+    "frames": 32,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "deny",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        12
+       ],
+       [
+        23,
+        32
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.9800000000000001,
+        5.12,
+        7
+       ],
+       "target": [
+        0,
+        4.42,
+        0
+       ]
+      },
+      {
+       "f": 31,
+       "pos": [
+        -0.33866,
+        4.819,
+        5.739999999999999
+       ],
+       "target": [
+        0,
+        4.42,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "027_twins",
+    "frames": 33,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "granny",
+      "size": 1,
+      "pos": [
+       -2.26,
+       0
+      ],
+      "yaw": 23,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     },
+     {
+      "character": "gran",
+      "size": 1,
+      "pos": [
+       2.26,
+       0
+      ],
+      "yaw": -23,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.0285,
+        4.84,
+        18.7
+       ],
+       "target": [
+        0,
+        3.14,
+        0
+       ]
+      },
+      {
+       "f": 32,
+       "pos": [
+        -0.43757999999999997,
+        4.109,
+        16.83
+       ],
+       "target": [
+        0,
+        3.14,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "028_window",
+    "frames": 32,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "granny",
+      "size": 1,
+      "pos": [
+       -3.1,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "sob",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -4.78,
+        4.27,
+        12
+       ],
+       "target": [
+        -4.720000000000001,
+        3.57,
+        0
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        -4.738,
+        4.27,
+        11.7
+       ],
+       "target": [
+        -3.1,
+        3.57,
+        0
+       ],
+       "ease": "easeOutSine"
+      },
+      {
+       "f": 31,
+       "pos": [
+        -3.6805600000000003,
+        3.969,
+        9.84
+       ],
+       "target": [
+        -3.1,
+        3.57,
+        0
+       ]
+      }
+     ],
+     "roll": -1.8
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": [
+     [
+      0,
+      7
+     ]
+    ]
+   },
+   {
+    "id": "029_window",
+    "frames": 34,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "granny",
+      "size": 1,
+      "pos": [
+       -3.1,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "sob",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "tear"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -2.12,
+        5.12,
+        7
+       ],
+       "target": [
+        -3.1,
+        4.42,
+        0
+       ]
+      },
+      {
+       "f": 33,
+       "pos": [
+        -2.76134,
+        4.819,
+        5.739999999999999
+       ],
+       "target": [
+        -3.1,
+        4.42,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "030_window",
+    "frames": 29,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "granny",
+      "size": 1,
+      "pos": [
+       -3.1,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "pointUp",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "tear"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -4.5,
+        4.68,
+        10
+       ],
+       "target": [
+        -3.1,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 28,
+       "pos": [
+        -3.5838,
+        4.379,
+        8.2
+       ],
+       "target": [
+        -3.1,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "031_coat",
+    "frames": 39,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        3.7040000000000006,
+        4.49,
+        5.999999999999999
+       ],
+       "target": [
+        5.45,
+        3.79,
+        -3.7
+       ]
+      },
+      {
+       "f": 38,
+       "pos": [
+        3.3740060000000005,
+        4.189,
+        4.253999999999999
+       ],
+       "target": [
+        5.45,
+        3.79,
+        -3.7
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "032_window",
+    "frames": 33,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "granny",
+      "size": 1,
+      "pos": [
+       -3.1,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "tear"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        9
+       ],
+       [
+        9,
+        23
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -4.220000000000001,
+        4.68,
+        8
+       ],
+       "target": [
+        -3.1,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 32,
+       "pos": [
+        -3.4870400000000004,
+        4.379,
+        6.56
+       ],
+       "target": [
+        -3.1,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "033_home",
+    "frames": 28,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": false
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       -2.55,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "nod",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        4,
+        18
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.5699999999999998,
+        5.12,
+        7
+       ],
+       "target": [
+        -2.55,
+        4.42,
+        0
+       ]
+      },
+      {
+       "f": 27,
+       "pos": [
+        -2.21134,
+        4.819,
+        5.739999999999999
+       ],
+       "target": [
+        -2.55,
+        4.42,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "034_home",
+    "frames": 52,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "granny",
+      "size": 1,
+      "pos": [
+       2.66,
+       0
+      ],
+      "yaw": -9,
+      "clips": [
+       {
+        "clip": "hold",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "tear"
+       }
+      ],
+      "prop": "coat"
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        2.4800000000000004,
+        4.27,
+        11
+       ],
+       "target": [
+        2.2600000000000002,
+        3.57,
+        0
+       ]
+      },
+      {
+       "f": 51,
+       "pos": [
+        3.1710200000000004,
+        3.969,
+        9.02
+       ],
+       "target": [
+        2.2600000000000002,
+        3.57,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "035_home",
+    "frames": 28,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "gran",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.2600000000000002,
+        4.68,
+        9
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 27,
+       "pos": [
+        0.4354200000000001,
+        4.379,
+        7.38
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "036_home",
+    "frames": 36,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "gran",
+      "size": 1,
+      "pos": [
+       -2.55,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "blank"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -3.53,
+        5.12,
+        7
+       ],
+       "target": [
+        -2.55,
+        4.42,
+        0
+       ]
+      },
+      {
+       "f": 35,
+       "pos": [
+        -2.88866,
+        4.819,
+        5.739999999999999
+       ],
+       "target": [
+        -2.55,
+        4.42,
+        0
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "037_home",
+    "frames": 71,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "gran",
+      "size": 1,
+      "pos": [
+       2.66,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "reachForward",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 38,
+        "v": "nervous"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        6
+       ],
+       [
+        7,
+        10
+       ],
+       [
+        10,
+        27
+       ],
+       [
+        27,
+        36
+       ],
+       [
+        42,
+        48
+       ],
+       [
+        48,
+        61
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        4.0600000000000005,
+        4.68,
+        10
+       ],
+       "target": [
+        2.66,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 70,
+       "pos": [
+        3.1438,
+        4.379,
+        8.2
+       ],
+       "target": [
+        2.66,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "038_window",
+    "frames": 26,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "granny",
+      "size": 1,
+      "pos": [
+       -3.1,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "sob",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "tear"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        16
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -4.08,
+        5.12,
+        7
+       ],
+       "target": [
+        -3.1,
+        4.42,
+        0
+       ]
+      },
+      {
+       "f": 25,
+       "pos": [
+        -3.43866,
+        4.819,
+        5.739999999999999
+       ],
+       "target": [
+        -3.1,
+        4.42,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "039_home",
+    "frames": 38,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       -2.55,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "handUpQuick",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "stunned"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        4
+       ],
+       [
+        5,
+        11
+       ],
+       [
+        12,
+        15
+       ],
+       [
+        16,
+        28
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.4299999999999997,
+        4.68,
+        8
+       ],
+       "target": [
+        -1.4699999999999998,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        -1.4579999999999997,
+        4.68,
+        7.8
+       ],
+       "target": [
+        -2.55,
+        3.98,
+        0
+       ],
+       "ease": "easeOutSine"
+      },
+      {
+       "f": 37,
+       "pos": [
+        -2.16296,
+        4.379,
+        6.56
+       ],
+       "target": [
+        -2.55,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": 1.8
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": [
+     [
+      0,
+      7
+     ]
+    ]
+   },
+   {
+    "id": "040_home",
+    "frames": 50,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       2.66,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "deny",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 27,
+        "v": "nervous"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        6
+       ],
+       [
+        6,
+        12
+       ],
+       [
+        12,
+        16
+       ],
+       [
+        16,
+        20
+       ],
+       [
+        20,
+        26
+       ],
+       [
+        26,
+        29
+       ],
+       [
+        29,
+        40
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.26,
+        4.68,
+        10
+       ],
+       "target": [
+        2.66,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 49,
+       "pos": [
+        2.1762,
+        4.379,
+        8.2
+       ],
+       "target": [
+        2.66,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "041_home",
+    "frames": 43,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": 9,
+      "clips": [
+       {
+        "clip": "offer",
+        "at": 7
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 23,
+        "v": "nervous"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        11
+       ],
+       [
+        12,
+        15
+       ],
+       [
+        14,
+        22
+       ],
+       [
+        22,
+        33
+       ]
+      ],
+      "prop": "ticket"
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.18000000000000002,
+        4.27,
+        11
+       ],
+       "target": [
+        -0.4,
+        3.57,
+        0
+       ]
+      },
+      {
+       "f": 42,
+       "pos": [
+        -0.95022,
+        3.969,
+        9.02
+       ],
+       "target": [
+        -0.4,
+        3.57,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "042_photo",
+    "frames": 34,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true,
+     "insert": "photo"
+    },
+    "look": "DAY_COOL",
+    "actors": [],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.22899999999999998,
+        5.2,
+        12.45
+       ],
+       "target": [
+        0,
+        4.5,
+        1
+       ]
+      },
+      {
+       "f": 33,
+       "pos": [
+        1.0292405,
+        4.899,
+        11.1905
+       ],
+       "target": [
+        0,
+        4.5,
+        1
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "043_girls",
+    "frames": 66,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       -2.26,
+       0
+      ],
+      "yaw": 23,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     },
+     {
+      "character": "lucy",
+      "size": 1,
+      "pos": [
+       2.26,
+       0
+      ],
+      "yaw": -23,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.0285,
+        4.84,
+        18.7
+       ],
+       "target": [
+        0,
+        3.14,
+        0
+       ]
+      },
+      {
+       "f": 65,
+       "pos": [
+        -0.43757999999999997,
+        4.109,
+        16.83
+       ],
+       "target": [
+        0,
+        3.14,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "044_home",
+    "frames": 32,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "blank"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        8
+       ],
+       [
+        8,
+        13
+       ],
+       [
+        13,
+        21
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.9800000000000001,
+        5.12,
+        7
+       ],
+       "target": [
+        0,
+        4.42,
+        0
+       ]
+      },
+      {
+       "f": 31,
+       "pos": [
+        -0.33866,
+        4.819,
+        5.739999999999999
+       ],
+       "target": [
+        0,
+        4.42,
+        0
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "045_home",
+    "frames": 37,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "lucy",
+      "size": 1,
+      "pos": [
+       -2.55,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "blank"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.4299999999999997,
+        4.68,
+        8
+       ],
+       "target": [
+        -2.55,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 36,
+       "pos": [
+        -2.16296,
+        4.379,
+        6.56
+       ],
+       "target": [
+        -2.55,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "046_home",
+    "frames": 26,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "lucy",
+      "size": 1,
+      "pos": [
+       2.66,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "nod",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.82,
+        5.12,
+        6
+       ],
+       "target": [
+        2.66,
+        4.42,
+        0
+       ]
+      },
+      {
+       "f": 25,
+       "pos": [
+        2.36972,
+        4.819,
+        4.92
+       ],
+       "target": [
+        2.66,
+        4.42,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "047_home",
+    "frames": 39,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "lucy",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "stunned"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.8400000000000001,
+        5.12,
+        6
+       ],
+       "target": [
+        0,
+        4.42,
+        0
+       ]
+      },
+      {
+       "f": 38,
+       "pos": [
+        0.29028000000000004,
+        4.819,
+        4.92
+       ],
+       "target": [
+        0,
+        4.42,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "048_home",
+    "frames": 31,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       -2.55,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "recoil",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "stunned"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        13
+       ],
+       [
+        13,
+        16
+       ],
+       [
+        16,
+        25
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -3.67,
+        4.68,
+        8
+       ],
+       "target": [
+        -2.55,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 30,
+       "pos": [
+        -2.9370399999999997,
+        4.379,
+        6.56
+       ],
+       "target": [
+        -2.55,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "049_photo",
+    "frames": 32,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true,
+     "insert": "photo"
+    },
+    "look": "DAY_COOL",
+    "actors": [],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.22899999999999998,
+        5.2,
+        12.45
+       ],
+       "target": [
+        0,
+        4.5,
+        1
+       ]
+      },
+      {
+       "f": 31,
+       "pos": [
+        -0.6216205,
+        4.899,
+        11.1905
+       ],
+       "target": [
+        0,
+        4.5,
+        1
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "050_stopwide",
+    "frames": 31,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": false,
+     "night": false,
+     "noCoat": true,
+     "rule": true
+    },
+    "look": "DAY_COOL",
+    "actors": [],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -11.31,
+        8,
+        26
+       ],
+       "target": [
+        0,
+        4,
+        -3
+       ]
+      },
+      {
+       "f": 30,
+       "pos": [
+        -7.348019999999999,
+        6.279999999999999,
+        20.779999999999998
+       ],
+       "target": [
+        0,
+        4,
+        -3
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "051_run",
+    "frames": 46,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": false,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       -1,
+       -2.2
+      ],
+      "yaw": 14,
+      "clips": [
+       {
+        "clip": "runLeaning",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         -1,
+         -2.2
+        ]
+       },
+       {
+        "f": 45,
+        "pos": [
+         1,
+         4.3
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.8200000000000003,
+        5.45,
+        10.8
+       ],
+       "target": [
+        0.7550000000000001,
+        3.45,
+        -2.2
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        1.0589214608920483,
+        5.45,
+        11.399369747899156
+       ],
+       "target": [
+        -0.7155785391079517,
+        3.45,
+        -1.2756302521008431
+       ],
+       "ease": "easeOutSine"
+      },
+      {
+       "f": 45,
+       "pos": [
+        1.7516600000000002,
+        4.59,
+        17.04
+       ],
+       "target": [
+        1,
+        3.45,
+        4.3
+       ]
+      }
+     ],
+     "roll": 1.8
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": [
+     [
+      0,
+      7
+     ]
+    ]
+   },
+   {
+    "id": "052_glass",
+    "frames": 30,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true,
+     "window": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "lucy",
+      "size": 1,
+      "elevation": 0.52,
+      "pos": [
+       0,
+       -1.85
+      ],
+      "yaw": -4,
+      "clips": [
+       {
+        "clip": "knock",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ],
+      "contactShadow": 0
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.8200000000000003,
+        5.31,
+        11.15
+       ],
+       "target": [
+        0,
+        4.97,
+        -1.85
+       ]
+      },
+      {
+       "f": 29,
+       "pos": [
+        -0.6289400000000002,
+        5.1638,
+        8.81
+       ],
+       "target": [
+        0,
+        4.97,
+        -1.85
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "053_glass",
+    "frames": 31,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true,
+     "window": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "lucy",
+      "size": 1,
+      "elevation": 0.52,
+      "pos": [
+       0,
+       -1.85
+      ],
+      "yaw": 4,
+      "clips": [
+       {
+        "clip": "knock",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "scream"
+       }
+      ],
+      "contactShadow": 0
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.2600000000000002,
+        5.31,
+        7.15
+       ],
+       "target": [
+        0,
+        4.97,
+        -1.85
+       ]
+      },
+      {
+       "f": 30,
+       "pos": [
+        0.4354200000000001,
+        5.1638,
+        5.529999999999999
+       ],
+       "target": [
+        0,
+        4.97,
+        -1.85
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "054_glass",
+    "frames": 69,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true,
+     "window": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "lucy",
+      "size": 1,
+      "elevation": 0.52,
+      "pos": [
+       0,
+       -1.85
+      ],
+      "yaw": -4,
+      "clips": [
+       {
+        "clip": "hold",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 37,
+        "v": "nervous"
+       }
+      ],
+      "contactShadow": 0,
+      "prop": "tickets"
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.18000000000000002,
+        5.31,
+        9.15
+       ],
+       "target": [
+        -0.4,
+        4.97,
+        -1.85
+       ]
+      },
+      {
+       "f": 68,
+       "pos": [
+        0.51102,
+        5.1638,
+        7.17
+       ],
+       "target": [
+        -0.4,
+        4.97,
+        -1.85
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "055_bus",
+    "frames": 25,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "stunned"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        15
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.9800000000000001,
+        5.12,
+        7
+       ],
+       "target": [
+        0,
+        4.42,
+        0
+       ]
+      },
+      {
+       "f": 24,
+       "pos": [
+        0.33866,
+        4.819,
+        5.739999999999999
+       ],
+       "target": [
+        0,
+        4.42,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "056_glass",
+    "frames": 32,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true,
+     "window": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "lucy",
+      "size": 1,
+      "elevation": 0.52,
+      "pos": [
+       0,
+       -1.85
+      ],
+      "yaw": -4,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ],
+      "contactShadow": 0
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.2600000000000002,
+        5.31,
+        7.15
+       ],
+       "target": [
+        0,
+        4.97,
+        -1.85
+       ]
+      },
+      {
+       "f": 31,
+       "pos": [
+        -0.4354200000000001,
+        5.1638,
+        5.529999999999999
+       ],
+       "target": [
+        0,
+        4.97,
+        -1.85
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "057_glass",
+    "frames": 31,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true,
+     "window": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "lucy",
+      "size": 1,
+      "elevation": 0.52,
+      "pos": [
+       0,
+       -1.85
+      ],
+      "yaw": 4,
+      "clips": [
+       {
+        "clip": "sob",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "tear"
+       }
+      ],
+      "contactShadow": 0
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.9800000000000001,
+        5.31,
+        5.15
+       ],
+       "target": [
+        0,
+        4.97,
+        -1.85
+       ]
+      },
+      {
+       "f": 30,
+       "pos": [
+        0.33866,
+        5.1638,
+        3.8899999999999992
+       ],
+       "target": [
+        0,
+        4.97,
+        -1.85
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "058_glass",
+    "frames": 59,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true,
+     "window": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "lucy",
+      "size": 1,
+      "elevation": 0.52,
+      "pos": [
+       0,
+       -1.85
+      ],
+      "yaw": -4,
+      "clips": [
+       {
+        "clip": "wave",
+        "at": 8
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "tear"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        5
+       ],
+       [
+        5,
+        13
+       ],
+       [
+        14,
+        28
+       ],
+       [
+        34,
+        39
+       ],
+       [
+        39,
+        49
+       ]
+      ],
+      "contactShadow": 0
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.4000000000000001,
+        5.31,
+        8.15
+       ],
+       "target": [
+        0,
+        4.97,
+        -1.85
+       ]
+      },
+      {
+       "f": 58,
+       "pos": [
+        -0.48380000000000006,
+        5.1638,
+        6.35
+       ],
+       "target": [
+        0,
+        4.97,
+        -1.85
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "059_glass",
+    "frames": 58,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true,
+     "window": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "lucy",
+      "size": 1,
+      "elevation": 0.52,
+      "pos": [
+       0,
+       -1.85
+      ],
+      "yaw": 4,
+      "clips": [
+       {
+        "clip": "plead",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "tear"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        4
+       ],
+       [
+        5,
+        10
+       ],
+       [
+        10,
+        17
+       ],
+       [
+        18,
+        21
+       ],
+       [
+        21,
+        32
+       ],
+       [
+        32,
+        37
+       ],
+       [
+        37,
+        48
+       ]
+      ],
+      "contactShadow": 0
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.12,
+        5.31,
+        6.15
+       ],
+       "target": [
+        0,
+        4.97,
+        -1.85
+       ]
+      },
+      {
+       "f": 57,
+       "pos": [
+        0.38704000000000005,
+        5.1638,
+        4.709999999999999
+       ],
+       "target": [
+        0,
+        4.97,
+        -1.85
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "060_clock",
+    "frames": 47,
+    "set": "borough",
+    "setParams": {
+     "room": true,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.62,
+        6.06,
+        3.5999999999999996
+       ],
+       "target": [
+        -0.026000000000000023,
+        6,
+        -4
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        0.6295,
+        6.06,
+        3.4099999999999993
+       ],
+       "target": [
+        1,
+        6,
+        -4
+       ],
+       "ease": "easeOutSine"
+      },
+      {
+       "f": 46,
+       "pos": [
+        1.193192,
+        6.0342,
+        2.2319999999999993
+       ],
+       "target": [
+        1,
+        6,
+        -4
+       ]
+      }
+     ],
+     "roll": -1.8
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": [
+     [
+      0,
+      7
+     ]
+    ]
+   },
+   {
+    "id": "061_bus",
+    "frames": 51,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "driver",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "offer",
+        "at": 8
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "blank"
+       },
+       {
+        "f": 27,
+        "v": "stunned"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.54,
+        4.27,
+        11
+       ],
+       "target": [
+        0,
+        3.57,
+        0
+       ]
+      },
+      {
+       "f": 50,
+       "pos": [
+        0.5321800000000001,
+        3.969,
+        9.02
+       ],
+       "target": [
+        0,
+        3.57,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "062_bus",
+    "frames": 39,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "driver",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        6
+       ],
+       [
+        7,
+        14
+       ],
+       [
+        14,
+        17
+       ],
+       [
+        17,
+        29
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.9800000000000001,
+        5.12,
+        7
+       ],
+       "target": [
+        0,
+        4.42,
+        0
+       ]
+      },
+      {
+       "f": 38,
+       "pos": [
+        -0.33866,
+        4.819,
+        5.739999999999999
+       ],
+       "target": [
+        0,
+        4.42,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "063_bus",
+    "frames": 38,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": 9,
+      "clips": [
+       {
+        "clip": "offer",
+        "at": 6
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "angryFrown"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        10
+       ],
+       [
+        10,
+        14
+       ],
+       [
+        14,
+        28
+       ]
+      ],
+      "prop": "pencil"
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.16000000000000003,
+        4.27,
+        12
+       ],
+       "target": [
+        -0.4,
+        3.57,
+        0
+       ]
+      },
+      {
+       "f": 37,
+       "pos": [
+        -1.00024,
+        3.969,
+        9.84
+       ],
+       "target": [
+        -0.4,
+        3.57,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "064_ticket",
+    "frames": 16,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": false,
+     "night": true,
+     "noCoat": true,
+     "insert": "ticket"
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.22899999999999998,
+        5.2,
+        12.45
+       ],
+       "target": [
+        0,
+        4.5,
+        1
+       ]
+      },
+      {
+       "f": 15,
+       "pos": [
+        1.0292405,
+        4.899,
+        11.1905
+       ],
+       "target": [
+        0,
+        4.5,
+        1
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "065_cross",
+    "frames": 39,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": false,
+     "night": true,
+     "noCoat": true,
+     "insert": "cross"
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.22899999999999998,
+        5.2,
+        12.45
+       ],
+       "target": [
+        1.54575,
+        4.5,
+        1
+       ]
+      },
+      {
+       "f": 7,
+       "pos": [
+        0.22327499999999997,
+        5.2,
+        12.163749999999999
+       ],
+       "target": [
+        0,
+        4.5,
+        1
+       ],
+       "ease": "easeOutSine"
+      },
+      {
+       "f": 38,
+       "pos": [
+        -0.6216205,
+        4.899,
+        11.1905
+       ],
+       "target": [
+        0,
+        4.5,
+        1
+       ]
+      }
+     ],
+     "roll": 1.8
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": [
+     [
+      0,
+      7
+     ]
+    ]
+   },
+   {
+    "id": "066_bus",
+    "frames": 24,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "deny",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "angryFrown"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        13
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.9800000000000001,
+        5.12,
+        7
+       ],
+       "target": [
+        -0.9450000000000001,
+        4.42,
+        0
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        -0.9555000000000001,
+        5.12,
+        6.825
+       ],
+       "target": [
+        0,
+        4.42,
+        0
+       ],
+       "ease": "easeOutSine"
+      },
+      {
+       "f": 23,
+       "pos": [
+        -0.33866,
+        4.819,
+        5.739999999999999
+       ],
+       "target": [
+        0,
+        4.42,
+        0
+       ]
+      }
+     ],
+     "roll": -1.8
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": [
+     [
+      0,
+      7
+     ]
+    ]
+   },
+   {
+    "id": "067_bus",
+    "frames": 45,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": 9,
+      "clips": [
+       {
+        "clip": "offer",
+        "at": 7
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "angryTalk"
+       },
+       {
+        "f": 24,
+        "v": "angryFrown"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        5
+       ],
+       [
+        6,
+        9
+       ],
+       [
+        9,
+        15
+       ],
+       [
+        15,
+        19
+       ],
+       [
+        19,
+        22
+       ],
+       [
+        21,
+        35
+       ]
+      ],
+      "prop": "photo"
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.18000000000000002,
+        4.27,
+        11
+       ],
+       "target": [
+        -0.4,
+        3.57,
+        0
+       ]
+      },
+      {
+       "f": 44,
+       "pos": [
+        -0.95022,
+        3.969,
+        9.02
+       ],
+       "target": [
+        -0.4,
+        3.57,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "068_bus",
+    "frames": 30,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "pointUp",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "angryTalk"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        4
+       ],
+       [
+        5,
+        10
+       ],
+       [
+        10,
+        13
+       ],
+       [
+        13,
+        23
+       ],
+       [
+        23,
+        26
+       ],
+       [
+        27,
+        30
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.12,
+        4.68,
+        8
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 29,
+       "pos": [
+        -0.38704000000000005,
+        4.379,
+        6.56
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "069_bus",
+    "frames": 29,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "driver",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "recoil",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "stunned"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        7
+       ],
+       [
+        7,
+        19
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.12,
+        4.68,
+        8
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 28,
+       "pos": [
+        0.38704000000000005,
+        4.379,
+        6.56
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "070_bus",
+    "frames": 33,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "driver",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.2600000000000002,
+        4.68,
+        9
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 32,
+       "pos": [
+        -0.4354200000000001,
+        4.379,
+        7.38
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "071_bus",
+    "frames": 36,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "driver",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "recoil",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.9800000000000001,
+        5.12,
+        7
+       ],
+       "target": [
+        0,
+        4.42,
+        0
+       ]
+      },
+      {
+       "f": 35,
+       "pos": [
+        0.33866,
+        4.819,
+        5.739999999999999
+       ],
+       "target": [
+        0,
+        4.42,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "072_arrival",
+    "frames": 53,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "lucy",
+      "size": 1,
+      "pos": [
+       -1,
+       -2.2
+      ],
+      "yaw": 14,
+      "clips": [
+       {
+        "clip": "runLeaning",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         -1,
+         -2.2
+        ]
+       },
+       {
+        "f": 52,
+        "pos": [
+         1,
+         4.3
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -2.8200000000000003,
+        5.45,
+        10.8
+       ],
+       "target": [
+        -1,
+        3.45,
+        -2.2
+       ]
+      },
+      {
+       "f": 52,
+       "pos": [
+        0.2483399999999999,
+        4.59,
+        17.04
+       ],
+       "target": [
+        1,
+        3.45,
+        4.3
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "073_bus",
+    "frames": 38,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "granny",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "plead",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "tear"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.6800000000000002,
+        4.27,
+        12
+       ],
+       "target": [
+        0,
+        3.57,
+        0
+       ]
+      },
+      {
+       "f": 37,
+       "pos": [
+        0.5805600000000001,
+        3.969,
+        9.84
+       ],
+       "target": [
+        0,
+        3.57,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "074_hug",
+    "frames": 27,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "granny",
+      "size": 1,
+      "pos": [
+       -0.88,
+       0
+      ],
+      "yaw": 64,
+      "clips": [
+       {
+        "clip": "hug",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "happyArcs"
+       }
+      ]
+     },
+     {
+      "character": "lucy",
+      "size": 0.84,
+      "pos": [
+       0.96,
+       0.38
+      ],
+      "yaw": -112,
+      "clips": [
+       {
+        "clip": "hug",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "tear"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        5.04,
+        4.13,
+        12
+       ],
+       "target": [
+        0,
+        3.43,
+        0
+       ]
+      },
+      {
+       "f": 26,
+       "pos": [
+        4.9298399999999996,
+        3.829,
+        9.84
+       ],
+       "target": [
+        0,
+        3.43,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "075_pair",
+    "frames": 48,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "granny",
+      "size": 1,
+      "pos": [
+       -1.96,
+       0
+      ],
+      "yaw": 6,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     },
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       1.96,
+       0
+      ],
+      "yaw": -6,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.0285,
+        4.84,
+        18.7
+       ],
+       "target": [
+        0,
+        3.14,
+        0
+       ]
+      },
+      {
+       "f": 47,
+       "pos": [
+        -0.43757999999999997,
+        4.109,
+        16.83
+       ],
+       "target": [
+        0,
+        3.14,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "076_stop",
+    "frames": 46,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "nod",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "happyArcs"
+       },
+       {
+        "f": 25,
+        "v": "happyArcs"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        6
+       ],
+       [
+        6,
+        15
+       ],
+       [
+        15,
+        19
+       ],
+       [
+        20,
+        23
+       ],
+       [
+        21,
+        28
+       ],
+       [
+        28,
+        31
+       ],
+       [
+        31,
+        36
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.2600000000000002,
+        4.68,
+        9
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 45,
+       "pos": [
+        -0.4354200000000001,
+        4.379,
+        7.38
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "077_drive",
+    "frames": 40,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": false,
+     "noCoat": true,
+     "drive": true
+    },
+    "look": "DAY_COOL",
+    "actors": [],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -11.31,
+        8,
+        26
+       ],
+       "target": [
+        3.915,
+        4,
+        -3
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        -11.02725,
+        8,
+        25.275
+       ],
+       "target": [
+        0,
+        4,
+        -3
+       ],
+       "ease": "easeOutSine"
+      },
+      {
+       "f": 39,
+       "pos": [
+        -11.20038,
+        6.279999999999999,
+        20.779999999999998
+       ],
+       "target": [
+        0,
+        4,
+        -3
+       ]
+      }
+     ],
+     "roll": 1.8
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": [
+     [
+      0,
+      7
+     ]
+    ]
+   },
+   {
+    "id": "078_buswide",
+    "frames": 40,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -11.31,
+        8,
+        26
+       ],
+       "target": [
+        0,
+        4,
+        -3
+       ]
+      },
+      {
+       "f": 39,
+       "pos": [
+        -7.348019999999999,
+        6.279999999999999,
+        20.779999999999998
+       ],
+       "target": [
+        0,
+        4,
+        -3
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "079_girls",
+    "frames": 55,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": false,
+     "night": false,
+     "noCoat": true
+    },
+    "look": "DAY_COOL",
+    "actors": [
+     {
+      "character": "june",
+      "size": 1,
+      "pos": [
+       -2.26,
+       0
+      ],
+      "yaw": 23,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "blank"
+       }
+      ]
+     },
+     {
+      "character": "lucy",
+      "size": 1,
+      "pos": [
+       2.26,
+       0
+      ],
+      "yaw": -23,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "blank"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.0285,
+        4.84,
+        18.7
+       ],
+       "target": [
+        0,
+        3.14,
+        0
+       ]
+      },
+      {
+       "f": 54,
+       "pos": [
+        -0.43757999999999997,
+        4.109,
+        16.83
+       ],
+       "target": [
+        0,
+        3.14,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#fff2e6",
+       "ground": "#ba9695",
+       "intensity": 1.58
+      },
+      "key": {
+       "color": "#ffe7c8",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "080_bus",
+    "frames": 47,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "driver2",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": -9,
+      "clips": [
+       {
+        "clip": "offer",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 25,
+        "v": "nervous"
+       }
+      ],
+      "prop": "hat"
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.16000000000000003,
+        4.27,
+        12
+       ],
+       "target": [
+        -0.4,
+        3.57,
+        0
+       ]
+      },
+      {
+       "f": 46,
+       "pos": [
+        0.59384,
+        3.969,
+        9.84
+       ],
+       "target": [
+        -0.4,
+        3.57,
+        0
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "081_bus",
+    "frames": 34,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "driver2",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": 21,
+      "clips": [
+       {
+        "clip": "look",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.2600000000000002,
+        4.68,
+        9
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 33,
+       "pos": [
+        0.4354200000000001,
+        4.379,
+        7.38
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "082_bus",
+    "frames": 49,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "driver2",
+      "size": 1,
+      "pos": [
+       0,
+       0
+      ],
+      "yaw": -21,
+      "clips": [
+       {
+        "clip": "plead",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 26,
+        "v": "nervous"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        5
+       ],
+       [
+        5,
+        12
+       ],
+       [
+        12,
+        15
+       ],
+       [
+        14,
+        17
+       ],
+       [
+        18,
+        22
+       ],
+       [
+        22,
+        26
+       ],
+       [
+        26,
+        29
+       ],
+       [
+        28,
+        39
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.12,
+        4.68,
+        8
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      },
+      {
+       "f": 48,
+       "pos": [
+        -0.38704000000000005,
+        4.379,
+        6.56
+       ],
+       "target": [
+        0,
+        3.98,
+        0
+       ]
+      }
+     ],
+     "roll": 0
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "083_fullwide",
+    "frames": 68,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true,
+     "riders": {
+      "skin": "#ffdbb4",
+      "hair": {
+       "style": "beanie",
+       "color": "#18223a"
+      },
+      "outfit": {
+       "torso": {
+        "kind": "coat",
+        "color": "#125057",
+        "trim": "#ffc450"
+       },
+       "sleeves": {
+        "color": "#125057",
+        "length": 0.81
+       },
+       "legs": {
+        "color": "#192432",
+        "shoes": "#291a25"
+       }
+      }
+     }
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -12.09,
+        8,
+        28
+       ],
+       "target": [
+        4.1850000000000005,
+        4,
+        -3
+       ]
+      },
+      {
+       "f": 7,
+       "pos": [
+        -11.787749999999999,
+        8,
+        27.224999999999998
+       ],
+       "target": [
+        0,
+        4,
+        -3
+       ],
+       "ease": "easeOutSine"
+      },
+      {
+       "f": 67,
+       "pos": [
+        -8.90661,
+        6.279999999999999,
+        15.91
+       ],
+       "target": [
+        0,
+        4,
+        -3
+       ]
+      }
+     ],
+     "roll": 1.8
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": [
+     [
+      0,
+      7
+     ]
+    ]
+   },
+   {
+    "id": "084_full",
+    "frames": 54,
+    "set": "borough",
+    "setParams": {
+     "room": false,
+     "bus": true,
+     "night": true,
+     "noCoat": true,
+     "riders": {
+      "skin": "#ffdbb4",
+      "hair": {
+       "style": "beanie",
+       "color": "#18223a"
+      },
+      "outfit": {
+       "torso": {
+        "kind": "coat",
+        "color": "#125057",
+        "trim": "#ffc450"
+       },
+       "sleeves": {
+        "color": "#125057",
+        "length": 0.81
+       },
+       "legs": {
+        "color": "#192432",
+        "shoes": "#291a25"
+       }
+      }
+     }
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [],
+    "camera": {
+     "fov": 47,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.7999999999999998,
+        5.15,
+        12
+       ],
+       "target": [
+        0,
+        5,
+        -3
+       ]
+      },
+      {
+       "f": 53,
+       "pos": [
+        2.0200500000000003,
+        5.0855,
+        7.050000000000001
+       ],
+       "target": [
+        0,
+        5,
+        -3
+       ]
+      }
+     ],
+     "roll": -1.15
+    },
+    "lookOverrides": {
+     "lights": {
+      "hemi": {
+       "sky": "#c4d1ff",
+       "ground": "#886e84",
+       "intensity": 0.93
+      },
+      "key": {
+       "color": "#ffcd9a",
+       "intensity": 1.94,
+       "shadow": true,
+       "from": [
+        -0.72,
+        0.48,
+        0.88
+       ]
+      }
+     }
+    },
+    "motionBlur": "off"
+   }
+  ],
+  "cast": {
+   "june": {
+    "skin": "#ffdbb4",
+    "hair": {
+     "style": "bob",
+     "color": "#70341c"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "coat",
+      "color": "#bf1936",
+      "trim": "#ffc450"
+     },
+     "sleeves": {
+      "color": "#bf1936",
+      "length": 0.81
+     },
+     "legs": {
+      "color": "#25304a",
+      "shoes": "#291a25"
+     }
+    }
+   },
+   "granny": {
+    "skin": "#ffdbb4",
+    "hair": {
+     "style": "curly",
+     "color": "#c7aaa1"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "coat",
+      "color": "#773679",
+      "trim": "#ffc450"
+     },
+     "sleeves": {
+      "color": "#773679",
+      "length": 0.81
+     },
+     "legs": {
+      "color": "#42304a",
+      "shoes": "#291a25"
+     }
+    }
+   },
+   "driver": {
+    "skin": "#ffdbb4",
+    "hair": {
+     "style": "beanie",
+     "color": "#18223a"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "coat",
+      "color": "#125057",
+      "trim": "#ffc450"
+     },
+     "sleeves": {
+      "color": "#125057",
+      "length": 0.81
+     },
+     "legs": {
+      "color": "#192432",
+      "shoes": "#291a25"
+     }
+    }
+   },
+   "driver2": {
+    "skin": "#ffdbb4",
+    "hair": {
+     "style": "sidePart",
+     "color": "#452d21"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "coat",
+      "color": "#125057",
+      "trim": "#ffc450"
+     },
+     "sleeves": {
+      "color": "#125057",
+      "length": 0.81
+     },
+     "legs": {
+      "color": "#192432",
+      "shoes": "#291a25"
+     }
+    }
+   },
+   "lucy": {
+    "skin": "#ffdbb4",
+    "hair": {
+     "style": "bob",
+     "color": "#70341c"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "coat",
+      "color": "#bf1936",
+      "trim": "#ffc450"
+     },
+     "sleeves": {
+      "color": "#bf1936",
+      "length": 0.81
+     },
+     "legs": {
+      "color": "#25304a",
+      "shoes": "#291a25"
+     }
+    }
+   },
+   "gran": {
+    "skin": "#ffdbb4",
+    "hair": {
+     "style": "curly",
+     "color": "#c7aaa1"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "coat",
+      "color": "#773679",
+      "trim": "#ffc450"
+     },
+     "sleeves": {
+      "color": "#773679",
+      "length": 0.81
+     },
+     "legs": {
+      "color": "#42304a",
+      "shoes": "#291a25"
+     }
+    }
+   }
+  }
+ },
+ "captions": [
+  {
+   "w": "in",
+   "f": 2
+  },
+  {
+   "w": "this",
+   "f": 8
+  },
+  {
+   "w": "town",
+   "f": 13
+  },
+  {
+   "w": "there's",
+   "f": 30
+  },
+  {
+   "w": "a",
+   "f": 34
+  },
+  {
+   "w": "strange",
+   "f": 36
+  },
+  {
+   "w": "rule",
+   "f": 48
+  },
+  {
+   "w": "never",
+   "f": 66
+  },
+  {
+   "w": "wave",
+   "f": 75
+  },
+  {
+   "w": "at",
+   "f": 83
+  },
+  {
+   "w": "the",
+   "f": 85
+  },
+  {
+   "w": "last",
+   "f": 87
+  },
+  {
+   "w": "bus",
+   "f": 97
+  },
+  {
+   "w": "last",
+   "f": 116
+  },
+  {
+   "w": "night",
+   "f": 126
+  },
+  {
+   "w": "I",
+   "f": 140
+  },
+  {
+   "w": "did",
+   "f": 142
+  },
+  {
+   "w": "this",
+   "f": 160
+  },
+  {
+   "w": "morning",
+   "f": 166
+  },
+  {
+   "w": "I",
+   "f": 184
+  },
+  {
+   "w": "had",
+   "f": 186
+  },
+  {
+   "w": "two",
+   "f": 192
+  },
+  {
+   "w": "grandmas",
+   "f": 198
+  },
+  {
+   "w": "both",
+   "f": 225
+  },
+  {
+   "w": "wore",
+   "f": 232
+  },
+  {
+   "w": "purple",
+   "f": 240
+  },
+  {
+   "w": "both",
+   "f": 260
+  },
+  {
+   "w": "called",
+   "f": 269
+  },
+  {
+   "w": "me",
+   "f": 275
+  },
+  {
+   "w": "Button",
+   "f": 279
+  },
+  {
+   "w": "and",
+   "f": 298
+  },
+  {
+   "w": "both",
+   "f": 303
+  },
+  {
+   "w": "screamed",
+   "f": 310
+  },
+  {
+   "w": "when",
+   "f": 324
+  },
+  {
+   "w": "they",
+   "f": 327
+  },
+  {
+   "w": "saw",
+   "f": 330
+  },
+  {
+   "w": "each",
+   "f": 337
+  },
+  {
+   "w": "other",
+   "f": 343
+  },
+  {
+   "w": "I",
+   "f": 359
+  },
+  {
+   "w": "grabbed",
+   "f": 364
+  },
+  {
+   "w": "my",
+   "f": 374
+  },
+  {
+   "w": "coat",
+   "f": 378
+  },
+  {
+   "w": "and",
+   "f": 387
+  },
+  {
+   "w": "ran",
+   "f": 391
+  },
+  {
+   "w": "to",
+   "f": 398
+  },
+  {
+   "w": "the",
+   "f": 400
+  },
+  {
+   "w": "bus",
+   "f": 403
+  },
+  {
+   "w": "stop",
+   "f": 409
+  },
+  {
+   "w": "the",
+   "f": 431
+  },
+  {
+   "w": "driver",
+   "f": 435
+  },
+  {
+   "w": "was",
+   "f": 445
+  },
+  {
+   "w": "still",
+   "f": 450
+  },
+  {
+   "w": "there",
+   "f": 458
+  },
+  {
+   "w": "he",
+   "f": 477
+  },
+  {
+   "w": "handed",
+   "f": 482
+  },
+  {
+   "w": "me",
+   "f": 491
+  },
+  {
+   "w": "a",
+   "f": 494
+  },
+  {
+   "w": "ticket",
+   "f": 496
+  },
+  {
+   "w": "with",
+   "f": 505
+  },
+  {
+   "w": "two",
+   "f": 510
+  },
+  {
+   "w": "little",
+   "f": 516
+  },
+  {
+   "w": "boxes",
+   "f": 522
+  },
+  {
+   "w": "on",
+   "f": 533
+  },
+  {
+   "w": "it",
+   "f": 538
+  },
+  {
+   "w": "one",
+   "f": 553
+  },
+  {
+   "w": "of",
+   "f": 559
+  },
+  {
+   "w": "them",
+   "f": 561
+  },
+  {
+   "w": "has",
+   "f": 566
+  },
+  {
+   "w": "to",
+   "f": 572
+  },
+  {
+   "w": "leave",
+   "f": 575
+  },
+  {
+   "w": "by",
+   "f": 582
+  },
+  {
+   "w": "midnight",
+   "f": 586
+  },
+  {
+   "w": "how",
+   "f": 612
+  },
+  {
+   "w": "do",
+   "f": 616
+  },
+  {
+   "w": "I",
+   "f": 619
+  },
+  {
+   "w": "know",
+   "f": 621
+  },
+  {
+   "w": "which",
+   "f": 628
+  },
+  {
+   "w": "one's",
+   "f": 633
+  },
+  {
+   "w": "real",
+   "f": 640
+  },
+  {
+   "w": "he",
+   "f": 661
+  },
+  {
+   "w": "just",
+   "f": 665
+  },
+  {
+   "w": "laughed",
+   "f": 673
+  },
+  {
+   "w": "so",
+   "f": 697
+  },
+  {
+   "w": "I",
+   "f": 704
+  },
+  {
+   "w": "made",
+   "f": 707
+  },
+  {
+   "w": "a",
+   "f": 713
+  },
+  {
+   "w": "test",
+   "f": 714
+  },
+  {
+   "w": "only",
+   "f": 739
+  },
+  {
+   "w": "my",
+   "f": 747
+  },
+  {
+   "w": "real",
+   "f": 752
+  },
+  {
+   "w": "grandma",
+   "f": 759
+  },
+  {
+   "w": "knew",
+   "f": 769
+  },
+  {
+   "w": "how",
+   "f": 775
+  },
+  {
+   "w": "I",
+   "f": 781
+  },
+  {
+   "w": "lost",
+   "f": 783
+  },
+  {
+   "w": "my",
+   "f": 792
+  },
+  {
+   "w": "front",
+   "f": 796
+  },
+  {
+   "w": "tooth",
+   "f": 803
+  },
+  {
+   "w": "ice",
+   "f": 824
+  },
+  {
+   "w": "skating",
+   "f": 832
+  },
+  {
+   "w": "they",
+   "f": 850
+  },
+  {
+   "w": "said",
+   "f": 853
+  },
+  {
+   "w": "together",
+   "f": 859
+  },
+  {
+   "w": "where",
+   "f": 883
+  },
+  {
+   "w": "did",
+   "f": 888
+  },
+  {
+   "w": "I",
+   "f": 891
+  },
+  {
+   "w": "hide",
+   "f": 893
+  },
+  {
+   "w": "my",
+   "f": 901
+  },
+  {
+   "w": "allowance",
+   "f": 904
+  },
+  {
+   "w": "inside",
+   "f": 931
+  },
+  {
+   "w": "the",
+   "f": 945
+  },
+  {
+   "w": "green",
+   "f": 947
+  },
+  {
+   "w": "clock",
+   "f": 956
+  },
+  {
+   "w": "great",
+   "f": 979
+  },
+  {
+   "w": "now",
+   "f": 1002
+  },
+  {
+   "w": "they",
+   "f": 1011
+  },
+  {
+   "w": "both",
+   "f": 1015
+  },
+  {
+   "w": "knew",
+   "f": 1023
+  },
+  {
+   "w": "then",
+   "f": 1044
+  },
+  {
+   "w": "the",
+   "f": 1051
+  },
+  {
+   "w": "one",
+   "f": 1054
+  },
+  {
+   "w": "by",
+   "f": 1060
+  },
+  {
+   "w": "the",
+   "f": 1064
+  },
+  {
+   "w": "window",
+   "f": 1067
+  },
+  {
+   "w": "started",
+   "f": 1076
+  },
+  {
+   "w": "crying",
+   "f": 1086
+  },
+  {
+   "w": "she",
+   "f": 1110
+  },
+  {
+   "w": "pointed",
+   "f": 1116
+  },
+  {
+   "w": "at",
+   "f": 1127
+  },
+  {
+   "w": "the",
+   "f": 1130
+  },
+  {
+   "w": "little",
+   "f": 1133
+  },
+  {
+   "w": "red",
+   "f": 1139
+  },
+  {
+   "w": "coat",
+   "f": 1145
+  },
+  {
+   "w": "on",
+   "f": 1153
+  },
+  {
+   "w": "the",
+   "f": 1155
+  },
+  {
+   "w": "wall",
+   "f": 1157
+  },
+  {
+   "w": "is",
+   "f": 1178
+  },
+  {
+   "w": "that",
+   "f": 1182
+  },
+  {
+   "w": "yours",
+   "f": 1187
+  },
+  {
+   "w": "I",
+   "f": 1211
+  },
+  {
+   "w": "nodded",
+   "f": 1215
+  },
+  {
+   "w": "she",
+   "f": 1239
+  },
+  {
+   "w": "hugged",
+   "f": 1246
+  },
+  {
+   "w": "it",
+   "f": 1252
+  },
+  {
+   "w": "like",
+   "f": 1255
+  },
+  {
+   "w": "it",
+   "f": 1260
+  },
+  {
+   "w": "was",
+   "f": 1262
+  },
+  {
+   "w": "a",
+   "f": 1266
+  },
+  {
+   "w": "person",
+   "f": 1268
+  },
+  {
+   "w": "the",
+   "f": 1291
+  },
+  {
+   "w": "other",
+   "f": 1295
+  },
+  {
+   "w": "grandma",
+   "f": 1302
+  },
+  {
+   "w": "went",
+   "f": 1313
+  },
+  {
+   "w": "completely",
+   "f": 1319
+  },
+  {
+   "w": "still",
+   "f": 1333
+  },
+  {
+   "w": "what's",
+   "f": 1355
+  },
+  {
+   "w": "your",
+   "f": 1362
+  },
+  {
+   "w": "granddaughter's",
+   "f": 1365
+  },
+  {
+   "w": "name",
+   "f": 1382
+  },
+  {
+   "w": "she",
+   "f": 1397
+  },
+  {
+   "w": "asked",
+   "f": 1403
+  },
+  {
+   "w": "Lucy",
+   "f": 1426
+  },
+  {
+   "w": "my",
+   "f": 1452
+  },
+  {
+   "w": "name",
+   "f": 1457
+  },
+  {
+   "w": "is",
+   "f": 1464
+  },
+  {
+   "w": "June",
+   "f": 1468
+  },
+  {
+   "w": "so",
+   "f": 1490
+  },
+  {
+   "w": "why",
+   "f": 1496
+  },
+  {
+   "w": "did",
+   "f": 1502
+  },
+  {
+   "w": "she",
+   "f": 1506
+  },
+  {
+   "w": "call",
+   "f": 1510
+  },
+  {
+   "w": "me",
+   "f": 1516
+  },
+  {
+   "w": "Button",
+   "f": 1519
+  },
+  {
+   "w": "I",
+   "f": 1540
+  },
+  {
+   "w": "turned",
+   "f": 1544
+  },
+  {
+   "w": "the",
+   "f": 1552
+  },
+  {
+   "w": "ticket",
+   "f": 1554
+  },
+  {
+   "w": "over",
+   "f": 1562
+  },
+  {
+   "w": "on",
+   "f": 1583
+  },
+  {
+   "w": "the",
+   "f": 1588
+  },
+  {
+   "w": "back",
+   "f": 1590
+  },
+  {
+   "w": "was",
+   "f": 1598
+  },
+  {
+   "w": "a",
+   "f": 1601
+  },
+  {
+   "w": "picture",
+   "f": 1604
+  },
+  {
+   "w": "of",
+   "f": 1614
+  },
+  {
+   "w": "two",
+   "f": 1617
+  },
+  {
+   "w": "little",
+   "f": 1623
+  },
+  {
+   "w": "girls",
+   "f": 1629
+  },
+  {
+   "w": "in",
+   "f": 1639
+  },
+  {
+   "w": "matching",
+   "f": 1643
+  },
+  {
+   "w": "red",
+   "f": 1654
+  },
+  {
+   "w": "coats",
+   "f": 1659
+  },
+  {
+   "w": "one",
+   "f": 1683
+  },
+  {
+   "w": "was",
+   "f": 1691
+  },
+  {
+   "w": "me",
+   "f": 1696
+  },
+  {
+   "w": "the",
+   "f": 1715
+  },
+  {
+   "w": "other",
+   "f": 1719
+  },
+  {
+   "w": "had",
+   "f": 1726
+  },
+  {
+   "w": "my",
+   "f": 1730
+  },
+  {
+   "w": "face",
+   "f": 1735
+  },
+  {
+   "w": "my",
+   "f": 1752
+  },
+  {
+   "w": "gap",
+   "f": 1758
+  },
+  {
+   "w": "even",
+   "f": 1772
+  },
+  {
+   "w": "my",
+   "f": 1778
+  },
+  {
+   "w": "crooked",
+   "f": 1782
+  },
+  {
+   "w": "bangs",
+   "f": 1792
+  },
+  {
+   "w": "underneath",
+   "f": 1817
+  },
+  {
+   "w": "it",
+   "f": 1830
+  },
+  {
+   "w": "said",
+   "f": 1833
+  },
+  {
+   "w": "two",
+   "f": 1848
+  },
+  {
+   "w": "towns",
+   "f": 1854
+  },
+  {
+   "w": "one",
+   "f": 1880
+  },
+  {
+   "w": "stop",
+   "f": 1888
+  },
+  {
+   "w": "I",
+   "f": 1911
+  },
+  {
+   "w": "ran",
+   "f": 1916
+  },
+  {
+   "w": "back",
+   "f": 1923
+  },
+  {
+   "w": "to",
+   "f": 1929
+  },
+  {
+   "w": "the",
+   "f": 1932
+  },
+  {
+   "w": "bus",
+   "f": 1935
+  },
+  {
+   "w": "there",
+   "f": 1957
+  },
+  {
+   "w": "was",
+   "f": 1962
+  },
+  {
+   "w": "a",
+   "f": 1966
+  },
+  {
+   "w": "girl",
+   "f": 1968
+  },
+  {
+   "w": "banging",
+   "f": 1977
+  },
+  {
+   "w": "on",
+   "f": 1987
+  },
+  {
+   "w": "the",
+   "f": 1990
+  },
+  {
+   "w": "glass",
+   "f": 1992
+  },
+  {
+   "w": "she",
+   "f": 2018
+  },
+  {
+   "w": "had",
+   "f": 2024
+  },
+  {
+   "w": "two",
+   "f": 2030
+  },
+  {
+   "w": "tickets",
+   "f": 2035
+  },
+  {
+   "w": "pressed",
+   "f": 2045
+  },
+  {
+   "w": "against",
+   "f": 2054
+  },
+  {
+   "w": "the",
+   "f": 2063
+  },
+  {
+   "w": "window",
+   "f": 2065
+  },
+  {
+   "w": "Lucy",
+   "f": 2087
+  },
+  {
+   "w": "she",
+   "f": 2112
+  },
+  {
+   "w": "saw",
+   "f": 2118
+  },
+  {
+   "w": "me",
+   "f": 2125
+  },
+  {
+   "w": "and",
+   "f": 2131
+  },
+  {
+   "w": "burst",
+   "f": 2134
+  },
+  {
+   "w": "into",
+   "f": 2144
+  },
+  {
+   "w": "tears",
+   "f": 2150
+  },
+  {
+   "w": "I",
+   "f": 2175
+  },
+  {
+   "w": "waved",
+   "f": 2180
+  },
+  {
+   "w": "yesterday",
+   "f": 2189
+  },
+  {
+   "w": "she",
+   "f": 2209
+  },
+  {
+   "w": "said",
+   "f": 2214
+  },
+  {
+   "w": "and",
+   "f": 2234
+  },
+  {
+   "w": "this",
+   "f": 2239
+  },
+  {
+   "w": "morning",
+   "f": 2244
+  },
+  {
+   "w": "my",
+   "f": 2252
+  },
+  {
+   "w": "grandma",
+   "f": 2255
+  },
+  {
+   "w": "was",
+   "f": 2266
+  },
+  {
+   "w": "gone",
+   "f": 2271
+  },
+  {
+   "w": "the",
+   "f": 2292
+  },
+  {
+   "w": "clock",
+   "f": 2296
+  },
+  {
+   "w": "struck",
+   "f": 2305
+  },
+  {
+   "w": "twelve",
+   "f": 2315
+  },
+  {
+   "w": "the",
+   "f": 2339
+  },
+  {
+   "w": "driver",
+   "f": 2343
+  },
+  {
+   "w": "held",
+   "f": 2354
+  },
+  {
+   "w": "out",
+   "f": 2361
+  },
+  {
+   "w": "his",
+   "f": 2364
+  },
+  {
+   "w": "hand",
+   "f": 2368
+  },
+  {
+   "w": "which",
+   "f": 2390
+  },
+  {
+   "w": "one's",
+   "f": 2397
+  },
+  {
+   "w": "the",
+   "f": 2404
+  },
+  {
+   "w": "fake",
+   "f": 2407
+  },
+  {
+   "w": "I",
+   "f": 2429
+  },
+  {
+   "w": "took",
+   "f": 2433
+  },
+  {
+   "w": "his",
+   "f": 2439
+  },
+  {
+   "w": "pencil",
+   "f": 2443
+  },
+  {
+   "w": "I",
+   "f": 2467
+  },
+  {
+   "w": "crossed",
+   "f": 2472
+  },
+  {
+   "w": "out",
+   "f": 2483
+  },
+  {
+   "w": "both",
+   "f": 2488
+  },
+  {
+   "w": "boxes",
+   "f": 2495
+  },
+  {
+   "w": "neither",
+   "f": 2522
+  },
+  {
+   "w": "then",
+   "f": 2546
+  },
+  {
+   "w": "I",
+   "f": 2552
+  },
+  {
+   "w": "held",
+   "f": 2555
+  },
+  {
+   "w": "up",
+   "f": 2561
+  },
+  {
+   "w": "the",
+   "f": 2565
+  },
+  {
+   "w": "picture",
+   "f": 2567
+  },
+  {
+   "w": "you",
+   "f": 2591
+  },
+  {
+   "w": "took",
+   "f": 2596
+  },
+  {
+   "w": "her",
+   "f": 2601
+  },
+  {
+   "w": "grandma",
+   "f": 2604
+  },
+  {
+   "w": "to",
+   "f": 2614
+  },
+  {
+   "w": "the",
+   "f": 2618
+  },
+  {
+   "w": "wrong",
+   "f": 2621
+  },
+  {
+   "w": "town",
+   "f": 2628
+  },
+  {
+   "w": "for",
+   "f": 2650
+  },
+  {
+   "w": "the",
+   "f": 2655
+  },
+  {
+   "w": "first",
+   "f": 2657
+  },
+  {
+   "w": "time",
+   "f": 2666
+  },
+  {
+   "w": "he",
+   "f": 2680
+  },
+  {
+   "w": "stopped",
+   "f": 2683
+  },
+  {
+   "w": "smiling",
+   "f": 2693
+  },
+  {
+   "w": "Lucy",
+   "f": 2719
+  },
+  {
+   "w": "ran",
+   "f": 2730
+  },
+  {
+   "w": "down",
+   "f": 2738
+  },
+  {
+   "w": "the",
+   "f": 2745
+  },
+  {
+   "w": "steps",
+   "f": 2747
+  },
+  {
+   "w": "her",
+   "f": 2772
+  },
+  {
+   "w": "grandma",
+   "f": 2777
+  },
+  {
+   "w": "dropped",
+   "f": 2788
+  },
+  {
+   "w": "the",
+   "f": 2798
+  },
+  {
+   "w": "coat",
+   "f": 2801
+  },
+  {
+   "w": "and",
+   "f": 2810
+  },
+  {
+   "w": "caught",
+   "f": 2813
+  },
+  {
+   "w": "her",
+   "f": 2820
+  },
+  {
+   "w": "mine",
+   "f": 2837
+  },
+  {
+   "w": "squeezed",
+   "f": 2846
+  },
+  {
+   "w": "my",
+   "f": 2857
+  },
+  {
+   "w": "hand",
+   "f": 2861
+  },
+  {
+   "w": "that",
+   "f": 2885
+  },
+  {
+   "w": "should've",
+   "f": 2891
+  },
+  {
+   "w": "been",
+   "f": 2900
+  },
+  {
+   "w": "the",
+   "f": 2905
+  },
+  {
+   "w": "end",
+   "f": 2906
+  },
+  {
+   "w": "of",
+   "f": 2913
+  },
+  {
+   "w": "it",
+   "f": 2916
+  },
+  {
+   "w": "except",
+   "f": 2931
+  },
+  {
+   "w": "last",
+   "f": 2943
+  },
+  {
+   "w": "sunday",
+   "f": 2950
+  },
+  {
+   "w": "the",
+   "f": 2969
+  },
+  {
+   "w": "bus",
+   "f": 2971
+  },
+  {
+   "w": "pulled",
+   "f": 2979
+  },
+  {
+   "w": "up",
+   "f": 2986
+  },
+  {
+   "w": "again",
+   "f": 2990
+  },
+  {
+   "w": "this",
+   "f": 3011
+  },
+  {
+   "w": "time",
+   "f": 3018
+  },
+  {
+   "w": "nobody",
+   "f": 3033
+  },
+  {
+   "w": "waved",
+   "f": 3043
+  },
+  {
+   "w": "the",
+   "f": 3066
+  },
+  {
+   "w": "driver",
+   "f": 3070
+  },
+  {
+   "w": "got",
+   "f": 3080
+  },
+  {
+   "w": "out",
+   "f": 3086
+  },
+  {
+   "w": "took",
+   "f": 3099
+  },
+  {
+   "w": "off",
+   "f": 3104
+  },
+  {
+   "w": "his",
+   "f": 3109
+  },
+  {
+   "w": "hat",
+   "f": 3113
+  },
+  {
+   "w": "and",
+   "f": 3127
+  },
+  {
+   "w": "asked",
+   "f": 3131
+  },
+  {
+   "w": "does",
+   "f": 3147
+  },
+  {
+   "w": "either",
+   "f": 3152
+  },
+  {
+   "w": "of",
+   "f": 3159
+  },
+  {
+   "w": "you",
+   "f": 3161
+  },
+  {
+   "w": "know",
+   "f": 3165
+  },
+  {
+   "w": "where",
+   "f": 3169
+  },
+  {
+   "w": "I",
+   "f": 3173
+  },
+  {
+   "w": "live",
+   "f": 3175
+  },
+  {
+   "w": "behind",
+   "f": 3196
+  },
+  {
+   "w": "him",
+   "f": 3207
+  },
+  {
+   "w": "every",
+   "f": 3216
+  },
+  {
+   "w": "seat",
+   "f": 3223
+  },
+  {
+   "w": "was",
+   "f": 3232
+  },
+  {
+   "w": "filled",
+   "f": 3238
+  },
+  {
+   "w": "with",
+   "f": 3264
+  },
+  {
+   "w": "drivers",
+   "f": 3269
+  }
+ ]
+}
