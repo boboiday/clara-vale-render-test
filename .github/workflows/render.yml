@@ -14,13 +14,18 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && npm ci
       - name: Render chunk
         run: |
           S=$(( ${{ matrix.chunk }} * 15 )); E=$(( S + 14 ))
           echo "frames $S-$E"
           time npx remotion render src/index.ts Final out/chunk-${{ matrix.chunk }}.mp4 --props=projects/echo/final.json --frames=$S-$E --muted --gl=angle --concurrency=4 --timeout=180000 --crf=18 --image-format=jpeg \
           || time npx remotion render src/index.ts Final out/chunk-${{ matrix.chunk }}.mp4 --props=projects/echo/final.json --frames=$S-$E --muted --gl=swangle --concurrency=4 --timeout=180000 --crf=18 --image-format=jpeg
+          if ffmpeg -i out/chunk-${{ matrix.chunk }}.mp4 -vf "blackdetect=d=0.4:pix_th=0.10" -f null - 2>&1 | grep -q black_start; then
+            echo "BLACK CHUNK, re-render swangle"
+            time npx remotion render src/index.ts Final out/chunk-${{ matrix.chunk }}.mp4 --props=projects/echo/final.json --frames=$S-$E --muted --gl=swangle --concurrency=4 --timeout=180000 --crf=18 --image-format=jpeg
+          fi
+          ffmpeg -i out/chunk-${{ matrix.chunk }}.mp4 -vf "blackdetect=d=0.4:pix_th=0.10" -f null - 2>&1 | grep black_start && exit 1 || echo "chunk QA ok"
       - uses: actions/upload-artifact@v4
         with:
           name: chunk-${{ matrix.chunk }}
