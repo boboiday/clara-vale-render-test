@@ -1,25 +1,49 @@
 name: render-sample
 on: workflow_dispatch
 jobs:
-  render:
+  chunk:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
-      - name: Install ffmpeg
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 libgl1-mesa-dri libgbm1
-      - name: Install deps
-        run: npm ci
-      - name: Render 150 frames (5s sample)
+      - run: npm ci
+      - name: Render chunk
         run: |
-          time npx remotion render src/index.ts Final out/sample-picture.mp4 --props=projects/echo/final.json --frames=0-149 --muted --gl=egl --concurrency=4 --timeout=180000 --crf=18 --image-format=jpeg
-      - name: Mux audio + probe
+          S=$(( ${{ matrix.chunk }} * 15 )); E=$(( S + 14 ))
+          echo "frames $S-$E"
+          time npx remotion render src/index.ts Final out/chunk-${{ matrix.chunk }}.mp4 --props=projects/echo/final.json --frames=$S-$E --muted --gl=angle --concurrency=4 --timeout=180000 --crf=18 --image-format=jpeg \
+          || time npx remotion render src/index.ts Final out/chunk-${{ matrix.chunk }}.mp4 --props=projects/echo/final.json --frames=$S-$E --muted --gl=swangle --concurrency=4 --timeout=180000 --crf=18 --image-format=jpeg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: out/chunk-${{ matrix.chunk }}.mp4
+  merge:
+    needs: chunk
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: chunks
+          merge-multiple: true
+      - name: Concat mux probe
         run: |
-          ffmpeg -v error -y -i out/sample-picture.mp4 -i projects/echo/audio/mix.wav -map 0:v -map 1:a -c:v copy -af "loudnorm=I=-15:TP=-1.5:LRA=8,aresample=48000,apad" -t 5 -c:a aac -b:a 160k -movflags +faststart out/sample.mp4
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          ls -lh chunks/
+          for i in 0 1 2 3 4 5 6 7 8 9; do echo "file 'chunks/chunk-$i.mp4'"; done > list.txt
+          mkdir -p out
+          ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy out/picture.mp4
+          ffmpeg -v error -y -i out/picture.mp4 -i projects/echo/audio/mix.wav -map 0:v -map 1:a -c:v copy -af "loudnorm=I=-15:TP=-1.5:LRA=8,aresample=48000,apad" -t 5 -c:a aac -b:a 160k -movflags +faststart out/sample.mp4
           ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,r_frame_rate,nb_frames -show_entries format=duration,size -of default=noprint_wrappers=1 out/sample.mp4
           ffmpeg -v error -y -i out/sample.mp4 -vf "select='eq(n\,15)+eq(n\,75)+eq(n\,135)',tile=3x1" -frames:v 1 out/contact.png
       - uses: actions/upload-artifact@v4
