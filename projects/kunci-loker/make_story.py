@@ -104,7 +104,7 @@ def tray(x, y, z, tilt=0):
 
 shots = []
 def S(id, cue, scene, actors, camera, vfx=None, sound=None, shadow=None):
-    s = {"id": id, "cue": cue, **scene, "actors": actors, "camera": camera}
+    s = {"id": id, "cue": cue, **scene, "actors": actors, "camera": camera, "motionBlur": "off"}
     if vfx: s["vfx"] = vfx
     if sound: s["sound"] = sound
     if shadow: s["shadow"] = shadow

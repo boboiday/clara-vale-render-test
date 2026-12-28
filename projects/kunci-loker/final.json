@@ -457,7 +457,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "02_dituduh",
@@ -876,7 +877,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "03_pulang_malam",
@@ -1005,7 +1007,8 @@
       ],
       "opacity": 0.5
      }
-    ]
+    ],
+    "motionBlur": "off"
    },
    {
     "id": "04_sepatu_basah",
@@ -1144,7 +1147,8 @@
       ],
       "opacity": 0.45
      }
-    ]
+    ],
+    "motionBlur": "off"
    },
    {
     "id": "05_ganti_gembok",
@@ -1336,7 +1340,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "06_sebelum_dibuka",
@@ -1497,7 +1502,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "07_tidak_berteriak",
@@ -1870,7 +1876,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "08_buka_buku",
@@ -2216,7 +2223,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "09_tanda_tangan",
@@ -2566,7 +2574,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "10_kolom_kecil",
@@ -2890,7 +2899,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "11_dimas_kunci",
@@ -3275,7 +3285,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "12_belum_kembali",
@@ -3491,7 +3502,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "13_ke_ruang_periksa",
@@ -3668,7 +3680,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "14_angkat_nampan",
@@ -3868,7 +3881,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "15_kunci_berkilau",
@@ -4114,7 +4128,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "16_semua_terdiam",
@@ -4346,7 +4361,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "17_minta_maaf",
@@ -4732,7 +4748,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "18_buku_dibaca",
@@ -5093,7 +5110,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "19_keras_keras",
@@ -5464,7 +5482,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "20_sebelum_tuduhan",
@@ -5838,7 +5857,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "21_sarung_tangan",
@@ -6005,7 +6025,8 @@
        "shadow": true
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "22_buka_klinik",
@@ -6188,7 +6209,8 @@
        }
       ]
      }
-    ]
+    ],
+    "motionBlur": "off"
    },
    {
     "id": "23_end_card",
@@ -6462,7 +6484,8 @@
        }
       ]
      }
-    ]
+    ],
+    "motionBlur": "off"
    }
   ],
   "cast": {
@@ -7078,5 +7101,6 @@
    "f": 1022,
    "a": 1
   }
- ]
+ ],
+ "scale": 1
 }
