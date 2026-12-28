@@ -114,7 +114,7 @@ def S(id, cue, scene, actors, camera, vfx=None, sound=None, shadow=None):
 S("01_hook_loker", 0, clinic(wall="#d7e6e1", table=False),
   [A("rani", 0.9, -5.8, yaw=-18, faces=[{"f": 0, "v": "stunned"}, {"word": 3, "v": "worried"}]),
    A("ratna", 3.3, -5.4, yaw=-38, face="angryTalk",
-     clips=[{"clip": "handUpQuick", "word": 1}])],
+     clips=[{"clip": "offer", "word": 1}])],
   push(0.5, 4.9, 11.0, 0.2, 4.0, -5.8, 0.11),
   vfx=props(*(locker(-2.7, -9.2, open_door=True) + cross_sign(3.0, 8.7, -10.6, 0.85))),
   sound="hit")
@@ -141,9 +141,9 @@ S("04_sepatu_basah", 14,
    "setParams": {"stone": "#b9c9c9", "floor": "#8fa5a8", "carpet": None, "banner": "#0f766e"}},
   [A("rani", 0, -2.0, yaw=8, face="worried", clips=[{"clip": "look", "word": 15}])],
   cam([3.2, 2.0, 8.6], [0, 2.6, -2], [2.8, 3.8, 9.6], [0, 3.8, -2], ease="easeOutQuad"),
-  vfx=props(box(0, 0.05, 0.6, 5.2, 0.07, 2.6, "#5b8fa8"),
-            box(-1.2, 0.1, 0.9, 1.6, 0.05, 0.5, "#bfe3f2"),
-            box(1.4, 0.1, 0.2, 1.1, 0.05, 0.4, "#d9f2fc"))
+  vfx=props(box(0, 0.05, 1.9, 5.2, 0.07, 2.4, "#5b8fa8"),
+            box(-1.2, 0.1, 2.1, 1.6, 0.05, 0.5, "#bfe3f2"),
+            box(1.4, 0.1, 1.6, 1.1, 0.05, 0.4, "#d9f2fc"))
     + [{"type": "rain", "count": 450, "box": [22, 16, 7], "centre": [0, 8, -10], "opacity": 0.32, "length": 1.3, "width": 0.02}],
   shadow={"focus": [0, 0, -4], "extent": 34})
 # 4 atasan suruh ganti gembok: gembok baru di meja (insert staging)
@@ -172,14 +172,14 @@ S("07_tidak_berteriak", 26, clinic(wall="#d9e8e2", table=False),
   vfx=props(*(locker(3.9, -9.2) + cross_sign(-3.4, 8.7, -10.6, 0.8))))
 # 7 membuka buku: insert meja, buku staging box
 S("08_buka_buku", 29, clinic(wall="#e6ead9", tile="#5b8a72"),
-  [A("rani", -1.7, -5.8, yaw=28, face="neutralTalk", clips=[{"clip": "hold", "word": 30}]),
-   A("ratna", 2.5, -6.1, yaw=-26, face="angryFrown")],
+  [A("rani", -2.0, -5.8, yaw=28, face="neutralTalk", clips=[{"clip": "hold", "word": 30}]),
+   A("ratna", 2.1, -6.1, yaw=-26, face="angryFrown")],
   cam([0.4, 9.6, 4.2], [0, 3.2, -4.2], [0.1, 8.4, 2.8], [0, 3.2, -4.2], fov=42),
   vfx=props(*book(0, 2.78, -4.0, 1.25)))
 # 8 menunjuk tanda tangan: over-shoulder samping
 S("09_tanda_tangan", 34, clinic(wall="#dfe7dd", tile="#5b8a72"),
   [A("rani", 2.2, -5.6, yaw=-32, face="neutralTalk", clips=[{"clip": "reachForward", "word": 34}]),
-   A("ratna", -2.7, -6.2, yaw=30, faces=[{"f": 0, "v": "angryFrown"}, {"word": 37, "v": "stunned"}])],
+   A("ratna", -2.2, -6.2, yaw=30, faces=[{"f": 0, "v": "angryFrown"}, {"word": 37, "v": "stunned"}])],
   push(-1.0, 6.6, 7.2, 0.2, 3.4, -4.2, 0.12, fov=42),
   vfx=props(*book(0.2, 2.78, -4.0, 1.35, rotY=-8)))
 # 9 kolom kecil tertulis: insert halaman dekat
@@ -191,7 +191,7 @@ S("10_kolom_kecil", 39, clinic(wall="#e9e4d4", tile="#8a7f5c", table_x=0),
   sound="whoosh")
 # 10 kilas balik Dimas bawa kunci koridor (kunci staging di tangan depan)
 S("11_dimas_kunci", 43, clinic(wall="#cfdbe8", tile="#4a6b8a", table=False),
-  [A("dimas", 3.0, 0.5, yaw=-115, face="neutralTalk", to=[-0.6, -5.8],
+  [A("dimas", 3.0, 0.5, yaw=-55, face="neutralTalk", to=[-0.6, -5.8],
      clips=[{"clip": "walk", "at": -100}, {"clip": "hold", "at": 0}])],
   cam([5.2, 4.9, 12.5], [1.6, 3.8, -1.5], [3.2, 4.9, 9.0], [0.2, 3.8, -4.5]),
   vfx=props(*(locker(-3.9, -9.2) + cross_sign(3.6, 8.5, -10.6, 0.85))))
@@ -213,7 +213,7 @@ S("13_ke_ruang_periksa", 50,
                box(4.9, 3.0, -4.18, 2.3, 5.2, 0.12, "#ccfbf1")])),
   sound="whoosh")
 # 13 mengangkat nampan
-S("14_angkat_nampan", 55, clinic(wall="#e0f2f1", tile="#2f7f86"),
+S("14_angkat_nampan", 55, clinic(wall="#e0f2f1", tile="#2f7f86", table=False),
   [A("rani", 0, -5.7, yaw=4, faces=[{"f": 0, "v": "neutralTalk"}, {"word": 56, "v": "stunned"}],
      clips=[{"clip": "hold", "word": 55}])],
   cam([-6.4, 5.2, 8.2], [0, 4.0, -5.0], [6.0, 5.2, 8.6], [0, 4.0, -5.0], ease="easeInOutSine"),
@@ -239,20 +239,20 @@ S("17_minta_maaf", 65, clinic(wall="#e7e2d6", tile="#8a6d4a", table=False),
    A("rani", 1.6, -4.8, yaw=-42, faces=[{"f": 0, "v": "blank"}, {"word": 68, "v": "happyArcs"}],
      clips=[{"clip": "offer", "word": 67}]),
    A("rekanA", 3.3, -6.6, yaw=-24, face="happyArcs"),
-   A("rekanB", -3.5, -6.6, yaw=24, face="dotSmile")],
-  push(0.1, 4.9, 11.6, 0, 4.0, -5.2, 0.1),
+   A("rekanB", -3.1, -6.6, yaw=24, face="dotSmile")],
+  push(0.1, 4.9, 12.8, 0, 4.0, -5.2, 0.09),
   vfx=props(*locker(4.4, -9.2)))
 # 17a buku dibaca: tim di meja
 S("18_buku_dibaca", 71, clinic(wall="#eef3e4", tile="#6b8f5a", window_glow=1.0, sky="#ffe9c4"),
   [A("rani", -2.2, -5.7, yaw=26, face="neutralTalk", clips=[{"clip": "hold", "word": 74}]),
    A("ratna", 0.9, -6.1, yaw=-12, face="dotSmile"),
-   A("rekanA", 3.2, -5.8, yaw=-28, face="happyArcs")],
+   A("rekanA", 2.9, -5.8, yaw=-28, face="happyArcs")],
   cam([-5.4, 6.0, 10.0], [-0.4, 3.9, -5.0], [3.6, 6.0, 10.8], [0.6, 3.9, -5.2]),
   vfx=props(*book(-0.4, 2.78, -4.0, 1.3, rotY=-6)))
 # 17b selalu dibaca keras-keras
 S("19_keras_keras", 77, clinic(wall="#f0ead8", tile="#8a7f5c", window_glow=1.0, sky="#ffe9c4"),
   [A("rani", 0, -5.5, yaw=5, faces=[{"f": 0, "v": "neutralTalk"}, {"word": 79, "v": "bigHappy"}],
-     clips=[{"clip": "handUpQuick", "word": 78}]),
+     clips=[{"clip": "presentPlate", "word": 78}]),
    A("dimas", -3.1, -6.0, yaw=28, face="happyArcs", clips=[{"clip": "nod", "word": 78}]),
    A("rekanB", 3.1, -6.0, yaw=-28, face="dotSmile")],
   push(0.7, 5.6, 11.2, 0, 4.0, -5.4, 0.1),
@@ -293,7 +293,7 @@ S("23_end_card", 94,
    A("ratna", 1.2, -2.6, yaw=-12, face="dotSmile"),
    A("dimas", 3.1, -3.6, yaw=-24, face="happyArcs"),
    A("rekanA", -3.5, -3.4, yaw=22, face="happyArcs")],
-  cam([0, 4.8, 12.5], [0, 4.1, -2.4], [0, 7.0, 19.5], [0, 4.2, -2.6], ease="easeOutQuad"),
+  cam([0, 4.9, 14.0], [0, 4.1, -2.4], [0, 7.0, 20.5], [0, 4.2, -2.6], ease="easeOutQuad"),
   vfx=props(*(cross_sign(0, 10.6, -21.4, 1.5) + key(4.3, 5.4, -6.2, 1.05, glow=0.35) +
               [box(4.3, 5.4, -6.55, 2.3, 2.9, 0.22, "#8a6a42"),
                box(4.3, 2.0, -6.55, 0.35, 4.0, 0.35, "#6b4f30")])),

@@ -38,7 +38,7 @@ export const Captions: React.FC<{ captions: Caption[] }> = ({ captions }) => {
   const k = height / 960, size = CAPTION_TUNE.xHeight * EM_PER_XHEIGHT * k;
   const base: React.CSSProperties = {
     position: "absolute", left: 0, width, textAlign: "center", whiteSpace: "nowrap",
-    top: CAPTION_TUNE.baseline * k - ASCENT * size, fontFamily: FONT, fontSize: Math.min(size,width * 1.47 / Math.max(1,word.length)), lineHeight: 1.4, fontWeight: 700,
+    top: CAPTION_TUNE.baseline * k - ASCENT * size, fontFamily: FONT, fontSize: Math.min(size,width * 1.15 / Math.max(1,word.length)), lineHeight: 1.4, fontWeight: 700,
     WebkitTextStroke: `${CAPTION_TUNE.outline * 2 * k}px #000`, paintOrder: "stroke fill", letterSpacing: 0,
   };
   const s = CAPTION_TUNE.shadow * k;
