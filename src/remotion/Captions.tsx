@@ -6,7 +6,7 @@
 import React, { useEffect, useState } from "react";
 import { continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 
-export type Caption = { w: string; f: number }; // text as displayed, first frame
+export type Caption = { w: string; f: number; a?: number }; // CP patch: w=grup 1-3 kata, a=indeks kata aktif (kuning)
 
 const FONT = "CaptionFont";
 // Poppins metrics (units per em 1000): ascender 1050, x-height 548
@@ -31,9 +31,10 @@ export const Captions: React.FC<{ captions: Caption[] }> = ({ captions }) => {
   const frame = useCurrentFrame();
   const { height, width } = useVideoConfig();
   const ready = useCaptionFont();
-  let word: string | null = null;
-  for (const c of captions) if (c.f <= frame) word = c.w; else break;
+  let word: string | null = null; let active = 0;
+  for (const c of captions) if (c.f <= frame) { word = c.w; active = c.a ?? 0; } else break;
   if (!ready || word === null) return null;
+  const parts = word.split(" ");
   const k = height / 960, size = CAPTION_TUNE.xHeight * EM_PER_XHEIGHT * k;
   const base: React.CSSProperties = {
     position: "absolute", left: 0, width, textAlign: "center", whiteSpace: "nowrap",
@@ -44,7 +45,9 @@ export const Captions: React.FC<{ captions: Caption[] }> = ({ captions }) => {
   return (
     <>
       <div style={{ ...base, color: "#000", transform: `translate(${s}px, ${s}px)` }}>{word}</div>
-      <div style={{ ...base, color: "#FCFCFC" }}>{word}</div>
+      <div style={{ ...base, color: "#FCFCFC" }}>{parts.map((part, i) => (
+        <span key={i} style={{ color: i === active ? "#FFD400" : "#FCFCFC" }}>{i ? " " : ""}{part}</span>
+      ))}</div>
     </>
   );
 };
