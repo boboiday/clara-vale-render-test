@@ -190,7 +190,7 @@ S("11_dimas_kunci", 43, ext(),
 S("12_belum_kembali", 48, room(),
   [A("dimas", -1.8, -0.5, yaw=58, faces=[{"f": 0, "v": "blank"}, {"word": 49, "v": "nervous"}],
      to=[3.2, 0.6], clips=[{"clip": "walk", "at": -100}])],
-  track([0.2, 5.6, 13.2], [-0.8, 3.7, -0.2], [2.6, 5.3, 12.2], [1.9, 3.7, 0.2], roll=-1.8),
+  track([-2.8, 5.6, 13.2], [-0.8, 3.7, -0.2], [-0.4, 5.3, 12.2], [1.9, 3.7, 0.2], roll=-1.8),
   vfx=props(*(table(-0.6, 1.8, w=4.6) + tray(-0.6, 2.6, 1.75))), shadow=SH)
 # 13 ke ruang periksa: jalan sepanjang fasad ke pintu
 S("13_ke_ruang_periksa", 50, ext(),
@@ -207,7 +207,7 @@ S("14_angkat_nampan", 55, ext(),
 # 15 kunci berkilau: insert payoff, nampan terangkat + kunci di meja
 S("15_kunci_berkilau", 57, ext(), [],
   cam(2.1, 6.2, 10.6, 0.1, 3.0, 1.4, roll=-1.15),
-  vfx=props(*(table(0.1, 1.8, w=6.2) + tray(-0.65, 3.35, 0.95, tilt=-16) +
+  vfx=props(*(table(0.1, 1.8, w=6.2) + tray(-0.55, 3.05, 1.25, tilt=-14) +
               key(0.75, 2.62, 1.75, 1.3, glow=0.8))),
   sound="hit", shadow=SH)
 # 16 semua terdiam: grup depan fasad, kunci di meja foreground
