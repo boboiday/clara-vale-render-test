@@ -53,3 +53,6 @@ sets.add("volcano", (scene, p, seed) => {
 
 import {borough} from "./borough";
 sets.add("borough",(scene,p)=>borough(scene,p) as Vfx[]);
+
+import {clinicBorough} from "./clinicBorough";
+sets.add("clinicBorough",(scene,p)=>clinicBorough(scene,p) as Vfx[]);

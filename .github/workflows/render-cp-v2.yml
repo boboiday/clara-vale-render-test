@@ -1,0 +1,67 @@
+name: render-cp-clara-vale-v2
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = 1 chunk saja (ukur waktu), full = 12 chunk + merge"
+        type: choice
+        options: [test, full]
+        default: test
+jobs:
+  chunk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJSON(inputs.mode == 'full' && '[0,1,2,3,4,5,6,7,8,9,10,11]' || '[0]') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && npm ci
+      - name: Render chunk 1080x1920 scale 1 (angle + blackdetect gate)
+        run: |
+          S=$(( ${{ matrix.chunk }} * 92 )); E=$(( S + 91 ))
+          if [ $E -gt 1094 ]; then E=1094; fi
+          echo "frames $S-$E"
+          time npx remotion render src/index.ts Final out/chunk-${{ matrix.chunk }}.mp4 --props=projects/kunci-loker-v2/final.json --frames=$S-$E --muted --gl=angle --concurrency=4 --timeout=180000 --crf=16 --image-format=jpeg \
+          || time npx remotion render src/index.ts Final out/chunk-${{ matrix.chunk }}.mp4 --props=projects/kunci-loker-v2/final.json --frames=$S-$E --muted --gl=swangle --concurrency=4 --timeout=180000 --crf=16 --image-format=jpeg
+          if ffmpeg -i out/chunk-${{ matrix.chunk }}.mp4 -vf "blackdetect=d=0.4:pix_th=0.10" -f null - 2>&1 | grep -q black_start; then
+            echo "BLACK CHUNK, re-render swangle"
+            time npx remotion render src/index.ts Final out/chunk-${{ matrix.chunk }}.mp4 --props=projects/kunci-loker-v2/final.json --frames=$S-$E --muted --gl=swangle --concurrency=4 --timeout=180000 --crf=16 --image-format=jpeg
+          fi
+          ffmpeg -i out/chunk-${{ matrix.chunk }}.mp4 -vf "blackdetect=d=0.4:pix_th=0.10" -f null - 2>&1 | grep black_start && exit 1 || echo "chunk QA ok"
+          ffprobe -v error -show_entries stream=width,height,nb_frames -show_entries format=duration,size -of default=noprint_wrappers=1 out/chunk-${{ matrix.chunk }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cp-chunk-${{ matrix.chunk }}
+          path: out/chunk-${{ matrix.chunk }}.mp4
+  merge:
+    if: inputs.mode == 'full'
+    needs: chunk
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: cp-chunk-*
+          path: chunks
+          merge-multiple: true
+      - name: Concat + mux VO + probe
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          ls -lh chunks/
+          for i in 0 1 2 3 4 5 6 7 8 9 10 11; do echo "file 'chunks/chunk-$i.mp4'"; done > list.txt
+          mkdir -p out
+          ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy out/picture.mp4
+          ffmpeg -v error -y -i out/picture.mp4 -i projects/kunci-loker-v2/audio/mix.wav -map 0:v -map 1:a -c:v copy -af "loudnorm=I=-16:TP=-1.5:LRA=8,aresample=48000,apad" -t 36.5 -c:a aac -b:a 192k -movflags +faststart out/contoh-cp-clara-vale-v2.mp4
+          ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,r_frame_rate,nb_frames -show_entries format=duration,size -of default=noprint_wrappers=1 out/contoh-cp-clara-vale-v2.mp4
+          if ffmpeg -i out/contoh-cp-clara-vale-v2.mp4 -vf "blackdetect=d=0.4:pix_th=0.10" -f null - 2>&1 | grep -q black_start; then echo "BLACK FINAL"; exit 1; else echo "final blackdetect ok"; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cp-clara-vale-v2
+          path: out/contoh-cp-clara-vale-v2.mp4
