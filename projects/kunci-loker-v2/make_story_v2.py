@@ -177,7 +177,7 @@ S("09_tanda_tangan", 34, room(),
 # 10 kolom kecil: insert buku, fasad amber background
 S("10_kolom_kecil", 39, ext(), [],
   cam(2.0, 6.6, 9.8, 0.1, 3.0, 1.4, roll=0),
-  vfx=props(*(table(0.1, 1.7, w=6.4) + book(0.1, 2.62, 1.6, 1.35, rotY=6) +
+  vfx=props(*(table(0.1, 1.7, w=6.4) + book(0.4, 2.62, 1.6, 1.3, rotY=6) +
               [box(1.55, 2.95, 2.35, 1.4, 0.07, 0.8, "#fde68a", rotY=6)])),
   sound="whoosh", shadow=SH)
 # 11 dimas bawa kunci: eksterior jalan ke loker
@@ -190,7 +190,7 @@ S("11_dimas_kunci", 43, ext(),
 S("12_belum_kembali", 48, room(),
   [A("dimas", -1.8, -0.5, yaw=58, faces=[{"f": 0, "v": "blank"}, {"word": 49, "v": "nervous"}],
      to=[3.2, 0.6], clips=[{"clip": "walk", "at": -100}])],
-  track([3.8, 5.6, 12.4], [-0.8, 3.7, -0.2], [4.4, 5.3, 11.4], [1.9, 3.7, 0.2], roll=-1.8),
+  track([0.2, 5.6, 13.2], [-0.8, 3.7, -0.2], [2.6, 5.3, 12.2], [1.9, 3.7, 0.2], roll=-1.8),
   vfx=props(*(table(-0.6, 1.8, w=4.6) + tray(-0.6, 2.6, 1.75))), shadow=SH)
 # 13 ke ruang periksa: jalan sepanjang fasad ke pintu
 S("13_ke_ruang_periksa", 50, ext(),
@@ -206,8 +206,8 @@ S("14_angkat_nampan", 55, ext(),
   vfx=props(*(table(0, 1.9, w=4.8) + tray(0, 3.55, 1.35, tilt=-10))), shadow=SH)
 # 15 kunci berkilau: insert payoff, nampan terangkat + kunci di meja
 S("15_kunci_berkilau", 57, ext(), [],
-  cam(2.1, 6.2, 9.6, 0.1, 3.0, 1.4, roll=-1.15),
-  vfx=props(*(table(0.1, 1.8, w=6.2) + tray(-1.05, 3.45, 1.15, tilt=-16) +
+  cam(2.1, 6.2, 10.6, 0.1, 3.0, 1.4, roll=-1.15),
+  vfx=props(*(table(0.1, 1.8, w=6.2) + tray(-0.65, 3.35, 0.95, tilt=-16) +
               key(0.75, 2.62, 1.75, 1.3, glow=0.8))),
   sound="hit", shadow=SH)
 # 16 semua terdiam: grup depan fasad, kunci di meja foreground
@@ -224,9 +224,9 @@ S("17_minta_maaf", 65, ext(),
      clips=[{"clip": "offer", "word": 66}, {"clip": "nod", "word": 68}]),
    A("rani", 1.4, -0.2, yaw=-34, faces=[{"f": 0, "v": "blank"}, {"word": 68, "v": "happyArcs"}],
      clips=[{"clip": "offer", "word": 67}]),
-   A("rekanA", 3.0, -1.8, yaw=-18, face="happyArcs"),
-   A("rekanB", -3.0, -1.8, yaw=18, face="dotSmile")],
-  cam(0.4, 5.4, 13.8, 0, 3.7, -0.4, roll=1.15),
+   A("rekanA", 2.7, -2.2, yaw=-18, face="happyArcs"),
+   A("rekanB", -2.7, -2.2, yaw=18, face="dotSmile")],
+  cam(0.4, 5.4, 14.8, 0, 3.7, -0.4, roll=1.15),
   vfx=props(*locker(3.4, -3.4)), shadow=SH)
 # 18 buku dibaca: room, tim di meja
 S("18_buku_dibaca", 71, room(),
@@ -239,9 +239,9 @@ S("18_buku_dibaca", 71, room(),
 S("19_keras_keras", 77, ext(),
   [A("rani", 0, -0.5, yaw=6, faces=[{"f": 0, "v": "neutralTalk"}, {"word": 79, "v": "bigHappy"}],
      clips=[{"clip": "presentPlate", "word": 78}]),
-   A("dimas", -2.5, -1.0, yaw=22, face="happyArcs", clips=[{"clip": "nod", "word": 78}]),
-   A("rekanB", 2.5, -1.0, yaw=-22, face="dotSmile")],
-  cam(0.8, 5.7, 13.6, 0, 3.7, -0.5, roll=1.8),
+   A("dimas", -2.2, -1.0, yaw=22, face="happyArcs", clips=[{"clip": "nod", "word": 78}]),
+   A("rekanB", 2.2, -1.0, yaw=-22, face="dotSmile")],
+  cam(0.8, 5.7, 14.6, 0, 3.7, -0.5, roll=1.8),
   vfx=props(*(table(0, 1.8, w=5.0) + book(0, 2.62, 1.75, 1.05))), shadow=SH)
 # 20 sebelum tuduhan: dua tokoh + loker + gembok meja
 S("20_sebelum_tuduhan", 80, ext(),
@@ -262,7 +262,7 @@ S("21_sarung_tangan", 84, ext(),
                box(0.45, 3.15, 1.75, 0.72, 0.22, 1.0, "#ffe3aa")])), shadow=SH)
 # 22 buka klinik: pintu bercahaya amber, wave
 S("22_buka_klinik", 89, ext(),
-  [A("rani", -0.8, 0, yaw=16, face="bigHappy", clips=[{"clip": "wave", "word": 91}]),
+  [A("rani", -0.45, 0, yaw=16, face="bigHappy", clips=[{"clip": "wave", "word": 91}]),
    A("rekanA", 1.7, -0.8, yaw=-10, face="happyArcs")],
   cam(0.6, 5.3, 13.8, 0, 3.7, -0.4, roll=-1.15),
   vfx=props(*door(-3.9, -4.4, open_glow=True)), shadow=SH)
@@ -271,9 +271,9 @@ S("23_end_card", 94, ext(),
   [A("rani", -1.5, -0.4, yaw=12, faces=[{"f": 0, "v": "bigHappy"}, {"word": 97, "v": "happyArcs"}],
      clips=[{"clip": "wave", "word": 95}]),
    A("ratna", 0.6, -0.9, yaw=-10, face="dotSmile"),
-   A("dimas", 2.6, -1.4, yaw=-20, face="happyArcs"),
-   A("rekanA", -3.1, -1.3, yaw=18, face="happyArcs")],
-  cam(0.2, 5.8, 16.2, 0, 3.7, -0.7, roll=1.15, push=0.88),
+   A("dimas", 2.35, -1.4, yaw=-20, face="happyArcs"),
+   A("rekanA", -2.75, -1.3, yaw=18, face="happyArcs")],
+  cam(0.2, 5.8, 17.2, 0, 3.7, -0.7, roll=1.15, push=0.88),
   vfx=props(*(table(3.6, 1.6, w=2.6) + key(3.6, 2.62, 1.55, 0.95, glow=0.4))),
   shadow=SH)
 
